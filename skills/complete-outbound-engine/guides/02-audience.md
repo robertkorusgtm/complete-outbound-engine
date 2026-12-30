@@ -13,6 +13,16 @@
 7. **Choose up to four kinds of buyer.** Each one gets its own message and needs its own 3,000 people for each message.
 8. **Size it.** Count companies, people and addresses you can really reach. If the list would run out in under three months, widen it now.
 
+## How to find what your best customers share
+
+1. **Put three stories side by side.** For each one, write what was happening before they bought, what changed, who pushed it through, what they'd tried and what they said about it.
+2. **Circle what turns up in all three.** Look at the situation first, and at industry and size after that. Three customers in three industries who all opened a second site that year have the second site in common.
+3. **Hold it against your worst customers.** If they share it too, it doesn't tell a good customer from a bad one, so keep looking.
+4. **Ask how you'd see it from outside:** a page on their site, a public record, a job post, a count. If there's no way, find the closest stand-in and write down that it's a stand-in.
+5. **Say it in one sentence:** "We help {this kind of company} when {this happens}, because {this is what it costs them}." If a colleague can name a company from that sentence, it's sharp enough.
+
+**A weak version describes a group,** such as mid-size companies in healthcare. **A strong one describes a situation,** such as clinic groups that added a location this year and still schedule by phone.
+
 ## The score
 
 Give each segment 0 to 3 on five things.
@@ -67,7 +77,7 @@ Fill it from calls and not from a template:
 5. What they do today instead of buying.
 6. What they'd say to kill the deal.
 7. A result you can prove, with its source.
-8. What they worry about and don't say. Keep this one for yourself.
+8. What they worry about and don't say. Handle this one with care: when an email touches it, the next line has to take it off them, and guide 9 shows how.
 
 ## Who never gets an email
 

@@ -6,6 +6,16 @@
 
 **Read first:** `guides/07-company-list.md` and `guides/08-people-list.md`. Open `automations/3-list-run.md` when they want it to run by itself.
 
+## The method in this stage
+
+| The idea | Why it holds | Bring it home with |
+|---|---|---|
+| **Cast wide, then filter** | Titles and categories are messy. On one real list, a wide search kept about 60% more of the right people than exact titles did | Show them three good people that exact titles would have missed |
+| **Believe the live page, and not the database** | Between 4% and 33% of the people a source returned had already left, depending on the source | Check three companies and three people together before running the rest |
+| **Never pay for a record that failed the step before** | Companies are agreed first, then people are confirmed, then you pay for emails | Show how many rows dropped out before the paid step, and what that saved |
+| **A filter removes, a preference ranks** | Too many filters leave you with a tiny list, and nobody notices what was lost | "Would you really turn this company away?" |
+| **Every drop gets a reason** | The most common reason tells you which filter to fix | Read the top three reasons together |
+
 ## Ask
 
 1. Is there a list somewhere already, such as an old export, a CRM or a past campaign?

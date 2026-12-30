@@ -6,6 +6,16 @@
 
 **Read first:** the launch checklist and "The first 72 hours" in `guides/11-answering-replies.md`, and "Is it landing" in `guides/06-sending-setup.md`. For the reviews, `guides/12-crm-and-results.md` and "Reading the results" in `guides/05-campaign-plan.md`.
 
+## The method in this stage
+
+| The idea | Why it holds | Bring it home with |
+|---|---|---|
+| **Delivery first, wording last** | If the emails didn't arrive, no other number means anything. Most teams start at the wrong end | Walk down the order with their own numbers and stop at the first yes |
+| **Decide on the count, and never on a feeling** | A message that works at 1 in 1,000 would still show nothing 72% of the time after 333 people | Show how many people each message has had, and how many it still needs |
+| **Write the rules before the results** | Once you like a message, you'll find a reason to keep it | Read their own keep and drop rules back to them at every review |
+| **Change two things at most in a month** | Change five and nobody can say which one helped | "If this month is better, what will we know?" |
+| **A dropped message is a result** | Knowing what this buyer doesn't care about makes the next message better | Write that line in the learning bank together |
+
 ## Launch week
 
 1. **Check warmup really ran** for at least 14 days, from the emails sent and not from the setting.

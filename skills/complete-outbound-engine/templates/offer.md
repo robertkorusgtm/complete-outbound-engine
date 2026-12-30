@@ -47,4 +47,4 @@
 | What happens after | | |
 | What the email must not promise | | |
 
-**Is it made yet?** [an outline, a sample or the finished thing. If it isn't made, the email says "I can put one together for you"]
+**Is it made yet?** [an outline, a sample or the finished thing. Until the finished one exists, the email says "I can put one together for you"]

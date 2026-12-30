@@ -26,6 +26,7 @@ DO THIS IN ORDER
 4. For the top two segments, find 20 real companies each, with the link that shows they fit. If you can't find 20, say so, because that's an answer about the segment.
 5. Estimate how many companies and people are in each one, and say how you worked it out.
 6. Choose up to four personas. For each: titles to search for, titles that look right and are wrong, what they're measured on, what a bad week looks like, what they do today instead of buying, and what would kill the deal. Use words from the call.
+   Then find four lines for each persona, copied exactly with where each one came from: something they want, something that gets in their way today, something they worry about, and how they hope to be seen. They become the first lines of the emails. When the call didn't give you one, leave it empty and write the question that would. Never make one up.
 7. Write who's left out as filters, and list everyone who must never get an email: current customers, open deals, partners, competitors, anyone who asked us to stop, anyone emailed in the last 60 to 90 days, and their parent and sister companies.
 8. Do the arithmetic: personas x versions of email 1 x 3,000 people. If the segment is too small for that, cut versions first, then personas.
 

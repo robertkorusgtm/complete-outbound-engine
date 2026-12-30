@@ -6,6 +6,16 @@
 
 **Read first:** `guides/fit-it-to-your-tools.md` and `guides/06-sending-setup.md`.
 
+## The method in this stage
+
+| The idea | Why it holds | Bring it home with |
+|---|---|---|
+| **Choose for the job, then the tool** | Tools change and the eight jobs don't. When you know the job, you can swap a tool without starting over | "What would stop if this tool disappeared tomorrow?" |
+| **Everything on a domain shares its reputation** | One bad mailbox can take the others on its domain down with it. That's why there are three at most, and never on the main domain | "What would it cost you if your normal company email started landing in spam?" |
+| **New mailboxes start small** | One that sends a lot in its first days looks like a spammer. Two weeks of warmup is the shortest anyone recommends, three or four is more common, and the placement test has the last word | Work out their launch date together from the day warmup starts |
+| **Only a placement test shows where the email lands** | Bounces and replies can look healthy on a domain that's failing | Read the first test result together, Google and Microsoft apart |
+| **Count what was sent** | A tool can say 30 a day and send 3 | Have them read yesterday's real number out of the tool |
+
 ## Part 1. Map the tools they already have
 
 Ask for all of it in one go. Most people can answer from memory:

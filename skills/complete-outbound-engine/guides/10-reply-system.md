@@ -4,7 +4,7 @@
 
 ## Three things you never skip
 
-1. An alert that reaches a person where they work.
+1. An alert that reaches a person where they work. At the smallest size, that can be somebody who checks the inbox at set times.
 2. A stop that works, everywhere at once.
 3. A list of who must never get an email that's current.
 

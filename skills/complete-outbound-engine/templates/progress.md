@@ -23,6 +23,21 @@
 
 - [The one thing to do next, who does it and by when]
 
+## The rules to remember
+
+One line for each stage, in your own words, written when the stage is finished. Together they're your playbook for the next campaign.
+
+| Stage | What I'd tell a colleague |
+|---|---|
+| 1. Vetting and ROI Analysis | |
+| 2. Email Infrastructure and Deliverability | |
+| 3. ICP, Segmentation and Signals | |
+| 4. Offer and Lead Magnet Creation | |
+| 5. List Building and Enrichment | |
+| 6. Copywriting and Sequencing | |
+| 7. Inbox Management, CRM and Automation | |
+| 8. Launch, Optimize, and Iterate | |
+
 ## Decisions
 
 | Date | What was decided | Who decided |

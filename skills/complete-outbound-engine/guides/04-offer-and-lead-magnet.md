@@ -49,6 +49,24 @@ Four routes, in the order to try them:
 3. **What someone will know afterward.** "You'll know your risk by Friday" beats "let's set up a call".
 4. **What you already have,** reworked into one page somebody can use in 30 minutes.
 
+**Questions that bring it out**
+
+- What happens on your first call that people always say was useful?
+- What do you look up about a company before you talk to them?
+- What can you see or measure about a buyer that they can't see themselves?
+- Which template, sheet or checklist does your own team use every week?
+- What could somebody make for one company in under an hour, without legal or product?
+
+**When the first draft is weak,** find the reason here before you write another:
+
+| What it sounds like | What's missing | How to fix it |
+|---|---|---|
+| A list of what you do | The outcome | Ask what the buyer has at the end, and start there |
+| True for any company in your field | The method, or the number | Say how you do it in one plain line, or how much they'd get |
+| Big and far away | An early win | Cut it down to what they'd see in the first week |
+| Useful, and a lot of work for them | Effort taken off them | Work from public information, or from one thing they forward |
+| Too good to be true | Proof, or a way out | Add one measured result, or let them stop after the first step |
+
 ## Make the first yes easy
 
 The email sells the first step and never the whole engagement. Each step gives more than it asks for:
@@ -87,11 +105,15 @@ Score each idea from 1 to 5 on four things, and make the ones that reach 15 out 
 - **Shows you're good at this.** It's the real work in miniature.
 - **About them:** their numbers, their market, their gap.
 
-**Places to look:** an audit of something you can see from outside, their numbers beside others like them, a piece of research, a look at two competitors, the worksheet your own team uses, one small piece of the real work, an introduction, or a free account.
+**The ones people ask for** have four more things in common. They can be used in under 15 minutes, they end in one small win, they make the reader look good when they pass it on, and they arrive in your reply with no form in the way. Long ebooks and general checklists rarely earn one.
+
+**Places to look:** an audit of something you can see from outside, their numbers beside others like them, a piece of research, a look at two competitors, the worksheet your own team uses, one small piece of the real work, an introduction, or a free account they can keep, already set up for them.
 
 **A high score can still fail in two ways.** It's useful but has nothing to do with what you sell, so it earns thanks and no conversation. Or it's on the subject and too thin, like a list of tips where they needed a diagnosis.
 
-**One limit:** an audit whose yes means admitting a problem isn't for a cold email. It works once a conversation has started.
+**Keep it apart from the offer.** Email 1 carries the offer and email 3 carries the lead magnet, so when they're the same thing, email 3 has nothing new to say. When the best free thing you have is the offer itself, leave it there and give away something smaller in email 3.
+
+**One limit:** an audit whose yes means admitting a problem isn't for a cold email. It works once a conversation has started. A look that finds them money or saves them time is fine, because nobody loses face by saying yes.
 
 ## Solve it before sending, and build it when it's needed
 

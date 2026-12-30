@@ -10,7 +10,7 @@ First, the assistant asks three questions:
 2. What do you sell, and to whom?
 3. Have you sent cold email before?
 
-From there it takes you through eight stages in order, saving every finished page in a `my-outbound` folder on your computer so you can stop and come back. It asks which tools you already use and reads their current help pages to fit each step to your setup.
+From there it takes you through eight stages in order, saving every finished page in a `my-outbound` folder on your computer so you can stop and come back. It asks which tools you already use and reads their current help pages to fit each step to your setup. It also explains why each step works, so by the end you know the method and could run the next campaign yourself.
 
 | Stage | What you do | What you have at the end |
 |---|---|---|
@@ -100,7 +100,7 @@ Everything is inside [`skills/complete-outbound-engine`](skills/complete-outboun
 
 | Folder | What it holds |
 |---|---|
-| [`stages`](skills/complete-outbound-engine/stages) | The eight stages, each with what to ask, what to do and when it's finished |
+| [`stages`](skills/complete-outbound-engine/stages) | The eight stages, each with the ideas behind it, what to ask, what to do and when it's finished |
 | [`guides`](skills/complete-outbound-engine/guides) | The method behind each stage, the full setup for HubSpot and for Salesforce, and how to do it all by hand |
 | [`automations`](skills/complete-outbound-engine/automations) | Five build guides to fit to your own tools |
 | [`prompts`](skills/complete-outbound-engine/prompts) | Eight prompts you can also use on their own |

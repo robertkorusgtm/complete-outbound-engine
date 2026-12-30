@@ -22,9 +22,15 @@
 >
 > [Signature, and an easy way out]
 
+**Notes on this one**
+
+- **Strongest line, and why it works:** [ ]
+- **Weakest line, and what would make it stronger:** [ ]
+- **Still missing, and the question that would fill it:** [ ]
+
 ## Email 1, version B: [what it tests]
 
-[The same shape. Only the opening idea changes]
+[The same shape and the same three notes. Only the opening idea changes]
 
 ## Email 2, two days later, same thread
 
@@ -34,7 +40,7 @@
 
 ## Email 3, three days after that, same thread
 
-> [The lead magnet: what it is, what it helps them do, that it's free, and one question]
+> [The lead magnet: the moment they'd use it, what it is, what it helps them do that day, that it's free, and one question or one word to reply with]
 >
 > [Signature, and an easy way out]
 

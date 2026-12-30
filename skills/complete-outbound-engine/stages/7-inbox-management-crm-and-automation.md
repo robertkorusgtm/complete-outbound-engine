@@ -6,6 +6,16 @@
 
 **Read first:** `guides/10-reply-system.md`, `guides/11-answering-replies.md`, and "Set up the CRM" in `guides/12-crm-and-results.md`. Then open the setup page for their CRM, `guides/crm-setup-hubspot.md` or `guides/crm-setup-salesforce.md`. Open a file in `automations/` only when you're about to plan that part.
 
+## The method in this stage
+
+| The idea | Why it holds | Bring it home with |
+|---|---|---|
+| **The first minutes matter most** | They've just read your name, and they're probably still at their desk | Time one practice reply together, from the alert to the answer |
+| **A no is as urgent as a yes** | Writing again to somebody who said stop costs you their goodwill, and it can break the law | Send a test "no thanks" and watch it stop everywhere |
+| **The machine sorts and drafts, and a person sends** | People who put up a hand and feel a machine on the other side tend to leave | Have them edit one draft until it sounds like them |
+| **Build small until a message works** | Automation around a message nobody answers is wasted work | "What would go wrong if somebody did this by hand for three months?" |
+| **Credit can't be worked out afterward** | Six months later nobody remembers which email started a deal | Agree in one sentence what counts as started by outbound, before there's money in it |
+
 ## Three things have to work before launch, at any size
 
 1. A yes reaches a person where they work, with one link that opens the thread.
