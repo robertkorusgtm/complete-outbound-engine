@@ -1,0 +1,13 @@
+{
+  "name": "complete-outbound-engine",
+  "version": "1.0",
+  "description": "Sets up cold outbound with you, one stage at a time, on the tools you already have. Eight stages, from vetting and ROI analysis to launch and the first monthly review.",
+  "author": {
+    "name": "Korus GTM",
+    "url": "https://korusgtm.com"
+  },
+  "homepage": "https://github.com/robertkorusgtm/complete-outbound-engine",
+  "repository": "https://github.com/robertkorusgtm/complete-outbound-engine",
+  "license": "MIT",
+  "keywords": ["outbound", "cold-email", "sales", "gtm", "lead-generation", "deliverability", "agency"]
+}

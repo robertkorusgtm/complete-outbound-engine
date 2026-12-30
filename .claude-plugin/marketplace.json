@@ -1,0 +1,15 @@
+{
+  "name": "korus-gtm",
+  "owner": {
+    "name": "Korus GTM"
+  },
+  "description": "Free tools from Korus GTM for teams building their own outbound.",
+  "plugins": [
+    {
+      "name": "complete-outbound-engine",
+      "source": "./",
+      "description": "Sets up cold outbound with you, one stage at a time, on the tools you already have.",
+      "category": "sales"
+    }
+  ]
+}

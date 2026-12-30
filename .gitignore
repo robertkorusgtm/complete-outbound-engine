@@ -1,0 +1,9 @@
+# Your own work stays on your computer
+my-outbound/
+
+# Keys never belong in a repo
+.env
+.env.*
+
+.DS_Store
+Thumbs.db

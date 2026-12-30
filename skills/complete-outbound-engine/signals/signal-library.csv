@@ -1,0 +1,391 @@
+id,group,signal,suggests,sells_to_it,where,url,fresh,type,confirmed
+P1,People moves,Past user or champion joins a new company,"Knows you, may bring you in",,"UserGems, Champify, LoneScale, Clay, Common Room, Sumble, HubSpot",https://usergems.com/product/signals,LoneScale daily,Both,Yes
+P2,People moves,Past evaluator moves,Already studied the problem,,"UserGems, Champify",https://usergems.com/product/signals,,Both,Yes
+P3,People moves,Buyer or champion leaves your customer,"Renewal risk, and a new door",,"UserGems, LoneScale",https://usergems.com/product/signals,LoneScale daily,Both,Yes
+P4,People moves,Key contact leaves a target account,Deal owner changed,,"LoneScale, Clay job change",https://www.lonescale.com/,,Stock,Yes
+P5,People moves,New executive or decision maker at target account,New leaders review tools,,"UserGems, Clay, Champify, LoneScale, ZoomInfo",https://help.usergems.com/article/signals-overview,,Stock,Yes
+P6,People moves,New hire matching a persona,Team is being rebuilt,,Clay (last 3 months),https://university.clay.com/docs/new-hire-signal-overview,1 action + 0.2 credits a check,Both,Yes
+P7,People moves,New individual contributor with a named tool skill,Tool in use or coming,,Sumble,https://docs.sumble.com/our-data/signals.md,,Both,Yes
+P8,People moves,Promotion,"Bigger scope, new budget",,"Clay, UserGems",https://university.clay.com/docs/promotion-signal-overview,1 action + 0.2 credits a check,Stock,Yes
+P9,People moves,Role change inside the same company,New problem set,,UserGems,https://usergems.com/product/signals,,Stock,Yes
+P10,People moves,C-suite change,Priorities get reset,,"ZoomInfo, PredictLeads, HubSpot news",https://docs.gtm.ai/docs/signals-insights,PredictLeads webhooks real time,Stock,Yes
+P11,People moves,Executive departs,"Gap, possible reorganization",,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P12,People moves,Executive retires,Planned succession,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P13,People moves,"Founder starts a new company, including stealth",New buyer with nothing installed,,Harmonic,https://harmonic.ai/,Weekly scout options,Stock,Yes
+P14,People moves,Buying group changed,Re-thread the deal,,"ZoomInfo, UserGems",https://docs.gtm.ai/docs/signals-insights,,Stock,Yes
+P15,People moves,No decision maker or too few contacts engaged,Deal is single-threaded,,"ZoomInfo, UserGems Multi-Thread",https://docs.gtm.ai/docs/signals-insights,,Both,Yes
+P16,People moves,Headcount growing in one function,That team has load and budget,,"Sumble, Clay",https://docs.sumble.com/our-data/signals.md,,Both,Yes
+P17,People moves,Headcount by function over time (including decline),Where they invest or cut,,"Clay detailed employee trends, Coresignal",https://www.clay.com/integrations/signal-points.md,,Custom,Yes
+P18,People moves,CRM contact's role is out of date,"Data decay, hidden moves",,"LoneScale, Champify",https://www.lonescale.com/,LoneScale daily,Stock,Yes
+P19,People moves,People on your calendar invites missing from CRM,Unmapped buyers,,"Champify, UserGems (Calendar Capture)",https://www.champify.io/,,Stock,Yes
+P20,Hiring,Open role posted,Work they can't cover,,"TheirStack, PredictLeads, Clay, UserGems, Common Room, Apollo",https://theirstack.com/en/pricing,TheirStack datasets hourly or daily,Both,Yes
+P21,Hiring,Tool named in a job post,Uses it or is buying it,,"TheirStack, Sumble",https://theirstack.com/en/pricing,TheirStack daily,Both,Yes
+P22,Hiring,First-ever mention of a technology by company or team,Adoption starting,,Sumble,https://docs.sumble.com/our-data/signals.md,,Stock,Yes
+P23,Hiring,Project or initiative described in posts,Budget and open evaluation,,"Sumble, TheirStack buying intents",https://docs.sumble.com/our-data/signals.md,TheirStack daily,Both,Yes
+P24,Hiring,Pain or custom keyword in job text,They describe the problem,,"Sumble keyword tracking, TheirStack filter, or read the job board yourself, because Greenhouse and Lever are open to read",https://docs.sumble.com/our-data/signals.md,,Custom,Yes
+P25,Hiring,Posting volume accelerates or falls over 12 months,Investment or freeze,,Sumble,https://docs.sumble.com/our-data/signals.md,,Stock,Yes
+P26,Hiring,Hiring surge,Scaling pain,,"Clay, Autobound velocity",https://www.autobound.ai/signals,Autobound weekly,Stock,Yes
+P27,Hiring,Open roles by department,Which team is under strain,,"Autobound, UserGems, Clay",https://www.autobound.ai/signals,Autobound weekly,Stock,Yes
+P28,Hiring,Hiring by location or new country,Expansion,,"Clay, Clay: Lusha",https://www.clay.com/integrations/signal-types,,Stock,Yes
+P29,Hiring,Role open a long time,"Hard to fill, may buy instead",,"TheirStack history (compute from dates), or track the dates yourself, because Greenhouse and Lever job boards are open to read",https://theirstack.com/en/docs/guides/how-to-find-reposted-jobs,,Custom,Reported
+P30,Hiring,Role reposted,Failed hire or churn,,TheirStack (feature in progress),https://theirstack.com/en/docs/guides/how-to-find-reposted-jobs,Reposts can show as new records,Custom,Reported
+P31,Hiring,Role closed or filled,New owner starting soon,,TheirStack job.closed,https://theirstack.com/en/pricing,Webhook,Custom,Yes
+P32,Hiring,Hiring manager named on the post,Who owns the problem,,TheirStack,https://theirstack.com/en/docs/data/job,,Stock,Yes
+P33,Hiring,Senior role posted,Leadership gap,,ZoomInfo,https://docs.gtm.ai/docs/signals-insights,,Stock,Yes
+P34,Hiring,Salary band on the post,"Budget level, cost of doing it by hand",,TheirStack,https://theirstack.com/docs/api-reference/jobs/search_jobs_v1,,Custom,Reported
+P35,Hiring,First hire ever in a function,Building from zero,,"TheirStack history (derive), or the careers page over time",https://theirstack.com/en/pricing,History to 2021,Custom,Reported
+P36,Hiring,Your product's mentions fall in their posts,You're being replaced,,Sumble own product churn,https://docs.sumble.com/our-data/signals.md,,Stock,Yes
+P37,Technology,Technology on their website,Fit or gap,,"BuiltWith, Wappalyzer, Clay: HG, Similarweb",https://builtwith.com/,BuiltWith weekly,Stock,Yes
+P38,Technology,Internal or backend tool a site scan can't see,Real stack,,"TheirStack, Sumble",https://theirstack.com/en/docs,TheirStack daily,Stock,Yes
+P39,Technology,Technology newly added,"Fresh project, integration need",,"BuiltWith first detected, ZoomInfo, Wappalyzer Watchlist, PredictLeads",https://docs.gtm.ai/docs/signals-insights,Weekly at BuiltWith,Stock,Yes
+P40,Technology,Technology dropped,Replacement in play,,"ZoomInfo, BuiltWith last detected, Wappalyzer",https://docs.gtm.ai/docs/signals-insights,Weekly at BuiltWith,Stock,Yes
+P41,Technology,Competitor's tool in use,Displacement target,,"Clay, UserGems Tech Stack, BuiltWith",https://www.clay.com/integrations/signal-types,,Stock,Yes
+P42,Technology,Competitor mentions fall while migration projects appear,Leaving a rival,,Sumble competitor churn,https://docs.sumble.com/our-data/signals.md,,Stock,Yes
+P43,Technology,Uses one tool but not its usual partner,Missing piece,,Clay alternative/complementary products,https://www.clay.com/integrations/signal-points.md,,Custom,Yes
+P44,Technology,IT spend estimate,Can they afford it,,"Clay IT spend signal, HG",https://www.clay.com/integrations/signal-points.md,,Stock,Yes
+P45,Technology,Cloud or AI spend estimate (modeled),"Cost pressure, AI maturity",,Sumble (paid),https://sumble.com/pricing,,Stock,Yes
+P46,Technology,Payment technology used,Payments fit,,Clay payment technologies,https://www.clay.com/integrations/signal-points.md,,Stock,Yes
+P47,Technology,"Store platform, and change of platform",Replatform project,,Store Leads,https://storeleads.app/,Weekly,Both,Yes
+P48,Technology,"App installed on store, with date",New initiative,,Store Leads,https://storeleads.app/,Weekly,Both,Yes
+P49,Technology,App removed from store,Unhappy or consolidating,,Store Leads change logs,https://storeleads.app/,Weekly,Custom,Reported
+P50,Technology,Mobile SDK added or removed,App vendor switch,,"Appfigures, Apptopia",https://app.appfigures.com/products/sdk-intelligence,Apptopia scans daily,Stock,Reported
+P51,Technology,Announced outsourcing or services contract end date,Rebid window,,"HG Contracts (public deals only, no SaaS renewals)",https://phoenix.hginsights.com/gtm/skills/hg-contracts,Cached 30 days,Custom,Yes
+P52,Technology,"AI agents, MCP, llms.txt or AI SDKs on site",AI adoption underway,,BuiltWith,https://builtwith.com/,Weekly,Stock,Yes
+P53,Technology,Data breach,Security urgency,,Clay,https://www.clay.com/integrations/signal-types,,Stock,Yes
+P54,Technology,External security rating drops,Board-level security pressure,,"Bitsight, SecurityScorecard (no source on sales use)",https://www.bitsight.com/blog/bitsights-ratings-algorithm-update-2026-makes-risk-vectors-more-impactful,,Custom,Reported
+P55,Research and intent,Company topic surge,Reading about the problem,,"Bombora, Intentsify, Delivr (via Clay), Apollo, Common Room",https://university.clay.com/docs/topic-intent,Weekly,Stock,Yes
+P56,Research and intent,A named person researching a topic,Who is reading,,"Clay topic intent (Delivr, Intentsify)",https://university.clay.com/docs/topic-intent,Weekly,Stock,Yes
+P57,Research and intent,Research level on a topic rises or falls,Heating or cooling,,"HubSpot, Clay",https://knowledge.hubspot.com/data-management/buyer-intent-intent-signals-and-custom-signals-frequently-asked-questions,,Stock,Yes
+P58,Research and intent,Views your G2 profile,Evaluating you,,G2,https://documentation.g2.com/docs/buyer-intent,,Stock,Yes
+P59,Research and intent,Views pricing on G2,Late stage,,G2,https://documentation.g2.com/docs/buyer-intent,,Stock,Yes
+P60,Research and intent,Views G2 alternatives page,Shopping or leaving,,G2,https://documentation.g2.com/docs/buyer-intent,,Stock,Yes
+P61,Research and intent,Views your G2 category,Early shortlist,,G2,https://documentation.g2.com/docs/buyer-intent,,Stock,Yes
+P62,Research and intent,Compares you on G2,Shortlisted,,G2,https://documentation.g2.com/docs/buyer-intent,,Stock,Yes
+P63,Research and intent,"Views a competitor's profile, pricing or comparison",Rival in play,,G2 competitive signals,https://documentation.g2.com/docs/buyer-intent,,Stock,Yes
+P64,Research and intent,Interacts with sponsored content on G2,Mild interest,,G2,https://documentation.g2.com/docs/buyer-intent,,Stock,Yes
+P65,Research and intent,Interacts with licensed G2 content,Mild interest,,G2,https://documentation.g2.com/docs/buyer-intent,,Stock,Yes
+P66,Research and intent,Views your G2 reference page,Checking proof,,G2,https://documentation.g2.com/docs/buyer-intent,,Stock,Yes
+P67,Research and intent,G2 buying stage and activity level,Priority score,,G2,https://documentation.g2.com/docs/buyer-intent,Daily,Stock,Yes
+P68,Research and intent,"Research on Capterra, GetApp, Software Advice",SMB shopping,,G2 (owns the sites since 2026),https://b2bsaasreviews.com/best-software-review-sites-capterra/,,Stock,Reported
+P69,Research and intent,TrustRadius category research,Category open,,TrustRadius (HG),https://rgi-fabric.hginsights.com/data/buyer-intent,,Stock,Yes
+P70,Research and intent,TrustRadius product page view,Looking at a vendor,,TrustRadius (HG),https://rgi-fabric.hginsights.com/data/buyer-intent,,Stock,Yes
+P71,Research and intent,TrustRadius side-by-side comparison,Shortlist exists,,TrustRadius (HG),https://rgi-fabric.hginsights.com/data/buyer-intent,,Stock,Yes
+P72,Research and intent,TechTarget content activity,Researching IT topic,,TechTarget via Common Room,https://www.commonroom.io/docs/signals/,,Stock,Yes
+P73,Research and intent,Predicted buying stage from mixed intent,"Score, not a fact",,"6sense, Demandbase",https://6sense.com/our-data/,,Stock,Reported
+P74,Research and intent,Anonymous keyword research tied to an account,Problem wording,,"6sense, Demandbase",https://6sense.com/our-data/,,Stock,Reported
+P75,Research and intent,LinkedIn Buyer Intent on an account,Looking at you on LinkedIn,,Sales Navigator Advanced,https://business.linkedin.com/sales-solutions/sales-navigator,,Stock,Yes
+P76,Research and intent,Survey-reported projects,Named initiative,,ZoomInfo,https://docs.gtm.ai/docs/signals-insights,,Stock,Yes
+P77,Research and intent,Survey-reported pain points,Stated problem,,ZoomInfo,https://docs.gtm.ai/docs/signals-insights,,Stock,Yes
+P78,Website visitors and product use,Anonymous company visits your site,Some interest,,"Clay, Leadfeeder, RB2B, ZoomInfo, HubSpot, Clay: Demandbase",https://university.clay.com/docs/website-tracking,Clay lag up to 30 min,Stock,Yes
+P79,Website visitors and product use,A named person visits,Who to write to,,"RB2B (US only), UserGems Elite, Vector",https://www.rb2b.com/pricing,,Stock,Yes
+P80,Website visitors and product use,Pricing page visit,Cost checking,,"Clay, most visitor tools",https://www.clay.com/integrations/signal-types,,Stock,Yes
+P81,Website visitors and product use,"Pages viewed, referrer and campaign tags",What they care about,,Clay web intent,https://university.clay.com/docs/website-tracking,Up to 30 min,Both,Yes
+P82,Website visitors and product use,Visit count and time on site,Depth of interest,,Clay,https://university.clay.com/docs/website-tracking,Up to 30 min,Custom,Yes
+P83,Website visitors and product use,Account starts or stops meeting your visit rule,Surge or cooling,,HubSpot Visitor Intent,https://knowledge.hubspot.com/data-management/buyer-intent-intent-signals-and-custom-signals-frequently-asked-questions,,Both,Yes
+P84,Website visitors and product use,Reads install or setup docs,Trying it now,,"Reo, Common Room with docs data",https://www.reo.dev/feature/developer-intent-signals,,Stock,Reported
+P85,Website visitors and product use,"Asks for demo, trial or quote",Hand raiser,,Your forms and CRM,https://www.demandbase.com/blog/real-time-buying-signals/,Act in minutes,Stock,Yes
+P86,Website visitors and product use,Starts a form and leaves,Stalled interest,,Your own form or website analytics,https://www.demandbase.com/blog/real-time-buying-signals/,,Custom,Yes
+P87,Website visitors and product use,Asks a real question in chat or webinar Q&A,Specific need,,"Chat tools, Qualified via Common Room",https://www.demandbase.com/blog/real-time-buying-signals/,,Custom,Yes
+P88,Website visitors and product use,Trial or freemium activity,Product fit,,"UserGems, Common Room, Apollo/Pocus",https://usergems.com/product/signals,,Both,Yes
+P89,Website visitors and product use,Product usage rises,Expansion,,Common Room (warehouse feeds),https://www.commonroom.io/docs/signals/,,Custom,Yes
+P90,Website visitors and product use,Product usage falls,Churn risk,,"Common Room data, Pocus",https://www.drevon.dev/blogs/apollo-buys-pocus-the-signal-based-selling-consolidation-has-started,,Custom,Reported
+P91,Website visitors and product use,Net Promoter Score response,Advocate or risk,,UserGems,https://usergems.com/product/signals,,Stock,Yes
+P92,Website visitors and product use,Gated content download,Topic interest,,"UserGems, your marketing tool",https://usergems.com/product/signals,,Stock,Yes
+P93,Website visitors and product use,Reply with a commercial question,Active interest,,Your sequencer or inbox,https://www.demandbase.com/blog/real-time-buying-signals/,Live,Stock,Yes
+P94,Website visitors and product use,"Email click (weak, bots inflate it)",Little alone,,Your sender or CRM,https://help.brevo.com/hc/en-us/articles/4406537065618,Live,Stock,Reported
+P95,Website visitors and product use,Webinar attendance and watch time,Time spent on the topic,,"ON24, Cvent",https://on24.com/platform/,,Stock,Reported
+P96,Website visitors and product use,Webinar poll answers and content clicks,Stated situation,,ON24,https://on24.com/platform/,,Custom,Reported
+P97,Website visitors and product use,Attended your event,Warm contact,,"UserGems, Luma, Meetup, Bevy via Common Room",https://www.commonroom.io/integrations/,,Stock,Yes
+P98,Website visitors and product use,Training course activity,Adoption depth,,Skilljar via Common Room,https://www.commonroom.io/integrations/,,Stock,Yes
+P99,Website visitors and product use,Support chat conversation,Pain or upsell,,Intercom via Common Room,https://www.commonroom.io/integrations/,,Custom,Yes
+P100,Website visitors and product use,Customer health score change,Risk or expansion,,"Gainsight, Vitally via Common Room",https://www.commonroom.io/integrations/,,Custom,Yes
+P101,Website visitors and product use,"Call mentions competitor, timing or budget",Why and when,,"UserGems, Gong, Champify",https://usergems.com/product/signals,,Custom,Yes
+P102,Website visitors and product use,Closed-lost deal where something changed,Reopen with a reason,,"UserGems, Champify",https://help.usergems.com/article/signals-overview,,Both,Yes
+P103,Website visitors and product use,Renewal coming with no activity,Churn risk,,ZoomInfo (needs CRM),https://docs.gtm.ai/docs/signals-insights,,Stock,Yes
+P104,Website visitors and product use,No follow-up after contact,Dropped lead,,ZoomInfo (needs CRM),https://docs.gtm.ai/docs/signals-insights,,Stock,Yes
+P105,Website visitors and product use,You won a similar account,Peer proof available,,ZoomInfo,https://docs.gtm.ai/docs/signals-insights,,Both,Yes
+P106,Website visitors and product use,Engages with your ads,Awareness,,Vector,https://www.vector.co/pricing,,Stock,Yes
+P107,Social and community,Person posts on LinkedIn about your topic,Open about the problem,,"Autobound, Octolens, Clay",https://www.autobound.ai/signals,Autobound daily,Custom,Yes
+P108,Social and community,Person comments on a post,Active interest,,Autobound,https://www.autobound.ai/signals,Every two weeks,Custom,Yes
+P109,Social and community,Person reacts to posts,Light interest,,Autobound,https://www.autobound.ai/signals,Daily,Stock,Yes
+P110,Social and community,Engages with a competitor's content,Watching rivals,,"Teamfluence, Amplemarket",https://teamfluence.com/pricing,,Stock,Yes
+P111,Social and community,Engages with your or your team's content,Warm,,"Teamfluence, Sales Navigator Advanced Plus",https://teamfluence.com/pricing,,Stock,Yes
+P112,Social and community,Engages with an industry influencer,Follows the topic,,Teamfluence,https://teamfluence.com/pricing,,Stock,Yes
+P113,Social and community,Views a team member's profile,Checking you out,,Teamfluence,https://teamfluence.com/pricing,,Stock,Yes
+P114,Social and community,Follows or connects,Open door,,Teamfluence,https://teamfluence.com/pricing,,Stock,Yes
+P115,Social and community,Company page posts,Their priorities in their words,,Autobound,https://www.autobound.ai/signals,Monthly,Custom,Yes
+P116,Social and community,Post on X,Stated pain or news,,"Octolens, Syften (add-on), Autobound",https://octolens.com/pricing,Autobound monthly,Both,Yes
+P117,Social and community,Reddit thread asking for a tool or venting,Active search,,"Octolens, Syften, Autobound, Common Room",https://octolens.com/pricing,"Autobound weekly, Octolens hourly on Pro",Both,Yes
+P118,Social and community,Hacker News mention,Developer interest,,"Octolens, Syften",https://syften.com/,Plan dependent,Stock,Yes
+P119,Social and community,Stack Overflow question,Stuck on a problem,,"Syften, Octolens, Common Room",https://syften.com/,,Stock,Yes
+P120,Social and community,Stars a GitHub repo (weak alone),Curiosity,,"Clay, Common Room, Reo",https://www.clay.com/integrations/signal-types,,Stock,Yes
+P121,Social and community,Forks a repo,Hands-on use,,Clay,https://www.clay.com/integrations/signal-types,,Stock,Yes
+P122,Social and community,Contributes or opens an issue,Real use,,"Clay contributors, Reo",https://www.clay.com/integrations/signal-types,,Stock,Yes
+P123,Social and community,Package or container downloads by company,Using your open source,,"Scarf, Reo",https://about.scarf.sh/,,Stock,Reported
+P124,Social and community,Activity in Slack or Discord communities,Peer questions,,"Common Room, Syften, Octolens (Discord)",https://www.commonroom.io/integrations/,,Both,Yes
+P125,Social and community,"Forum posts (Discourse, DEV and others)",Stuck or comparing,,"Syften, Common Room",https://syften.com/,,Stock,Yes
+P126,Social and community,Person appears on a podcast,"Priorities, a warm opener",,"Autobound, ZoomInfo, Podscan",https://help.podscan.fm/en/article/podscan-alerts-for-b2b-sales-teams-1keiqzj/,Podscan within 5 min,Stock,Yes
+P127,Social and community,Company mentioned on a podcast,Visibility or event,,"Podscan, Autobound",https://help.podscan.fm/en/article/podscan-alerts-for-b2b-sales-teams-1keiqzj/,Within 5 min,Custom,Yes
+P128,Social and community,Appears in a YouTube video or talk,Stated priorities,,"Autobound, Clay",https://www.autobound.ai/signals,Monthly,Custom,Yes
+P129,Social and community,Mentioned in newsletters or blogs,Momentum,,"Syften, Octolens (Scale and up)",https://syften.com/,,Stock,Yes
+P130,Social and community,Works with creators or influencers,Marketing motion,,"Clay: Modash, Influencer Club",https://www.clay.com/integrations.md,,Custom,Yes
+P131,Social and community,New review of a competitor,Unhappy user,,"Clay, Autobound G2 reviews, Octolens",https://www.clay.com/integrations/signal-types,Autobound monthly,Custom,Yes
+P132,Social and community,Feature request or gap complaint,Unmet need,,Clay,https://www.clay.com/integrations/signal-types,,Custom,Yes
+P133,Social and community,Employee review sentiment shifts,Management or process pain,,"Autobound, Clay (ratings)",https://www.autobound.ai/signals,Monthly,Custom,Yes
+P134,Social and community,Social follower and engagement growth,Brand investment,,"Clay social metrics, Store Leads followers",https://www.clay.com/integrations/signal-points.md,Store Leads weekly,Stock,Yes
+P135,Money and corporate events,Funding round,New budget (very crowded),,"Clay, PredictLeads, UserGems, Harmonic, Clay: Crunchbase, PitchBook, Dealroom",https://university.clay.com/docs/monitor-for-news-fundraising,Clay 1 action + 6 credits a result,Stock,Yes
+P136,Money and corporate events,New investor or investor mix,"Board pressure, warm path",,"Clay investors, Crunchbase",https://www.clay.com/integrations/signal-points.md,,Both,Yes
+P137,Money and corporate events,Company invests in another firm,Strategy direction,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P138,Money and corporate events,Invests in assets,Capital project,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P139,Money and corporate events,Goes public,Controls and scale needs,,"PredictLeads, ZoomInfo, UserGems",https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P140,Money and corporate events,Acquires a company,Integration work,,"PredictLeads, UserGems, ZoomInfo",https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P141,Money and corporate events,Is merged or acquired,"New owners, tool consolidation",,"PredictLeads, UserGems",https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P142,Money and corporate events,Sells assets,Refocus,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P143,Money and corporate events,Spins off a company or division,New entity needs its own systems,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P144,Money and corporate events,Private equity ownership,Efficiency and reporting push,,"Crunchbase, PitchBook",https://pitchbook.com/blog/discover-acquisition-opportunities-with-pitchbooks-new-dashboard-features,,Custom,Reported
+P145,Money and corporate events,PE holding period running long,Exit or add-on ahead,,PitchBook,https://pitchbook.com/blog/discover-acquisition-opportunities-with-pitchbooks-new-dashboard-features,,Custom,Reported
+P146,Money and corporate events,Earnings reported,Timing for public companies,,"PredictLeads, UserGems",https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P147,Money and corporate events,Earnings call language,Stated priorities or delays,,"ZoomInfo summaries, Autobound, AlphaSense",https://www.autobound.ai/signals,Autobound weekly,Custom,Yes
+P148,Money and corporate events,Revenue figure or estimate,Size and ability to pay,,"PredictLeads, Sumble (modeled), Owler, Store Leads",https://sumble.com/pricing,,Stock,Yes
+P149,Money and corporate events,Valuation reported,Growth expectations,,"PredictLeads, Clay",https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P150,Money and corporate events,Layoffs or headcount cut,Do more with less,,"PredictLeads, ZoomInfo, HubSpot, Clay",https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P151,Money and corporate events,Predicted layoff risk,Cost pressure ahead,,Crunchbase,https://support.crunchbase.com/hc/en-us/articles/53539733357459,,Stock,Reported
+P152,Money and corporate events,Office closure,Cost cutting,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P153,Money and corporate events,Bankruptcy,Usually a suppression flag,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P154,Money and corporate events,Files a lawsuit (news),Dispute or legal need,,"PredictLeads, Clay",https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P155,Money and corporate events,Reported problem or vulnerability,Urgent fix,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Custom,Yes
+P156,Money and corporate events,Negative news or distress,"Pain, or suppress",,Clay,https://www.clay.com/integrations/signal-types,,Custom,Yes
+P157,Money and corporate events,Regulatory event in the news,Deadline,,Clay,https://www.clay.com/integrations/signal-types,,Custom,Yes
+P158,Growth and digital presence,Total headcount trend (growing or flat),Scale or stall,,"Clay, Autobound, Harmonic",https://www.autobound.ai/signals,Autobound monthly,Both,Yes
+P159,Growth and digital presence,Engineering headcount change,Build capacity,,Harmonic,https://harmonic.ai/,90-day example,Stock,Yes
+P160,Growth and digital presence,Announced headcount increase,Planned growth,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P161,Growth and digital presence,Website traffic level,Size of demand,,"Similarweb, Clay: Semrush",https://www.clay.com/integrations.md,,Stock,Yes
+P162,Growth and digital presence,Traffic surge or drop,Win or problem,,"Similarweb, Clay, Harmonic",https://www.similarweb.com/corp/sales/sales-signals/,Harmonic 30-day example,Stock,Yes
+P163,Growth and digital presence,Traffic source mix,Channel dependence,,"Similarweb, Clay",https://www.clay.com/integrations/signal-types,,Custom,Yes
+P164,Growth and digital presence,Traffic by country,Market entry,,Clay traffic geography,https://www.clay.com/integrations/signal-points.md,,Custom,Yes
+P165,Growth and digital presence,"Bounce rate, visit length, pages per visit",Site problem,,Similarweb via Clay,https://www.clay.com/integrations/signal-points.md,,Custom,Yes
+P166,Growth and digital presence,Organic search visibility,SEO strength or slide,,"Clay: SerpStat, Ahrefs",https://www.clay.com/integrations.md,,Stock,Yes
+P167,Growth and digital presence,Paid keywords and ad history,What they pay to win,,SpyFu,https://imperialaitools.com/comparison/ahrefs-vs-spyfu-vs-semrush/,,Custom,Reported
+P168,Growth and digital presence,New backlinks,Press or partnerships,,Ahrefs,https://imperialaitools.com/comparison/ahrefs-vs-spyfu-vs-semrush/,,Custom,Reported
+P169,Growth and digital presence,Running Meta ads,Paid growth,,"Adyntel, Clay check",https://www.adyntel.com/,,Both,Yes
+P170,Growth and digital presence,Running Google ads,Paid growth,,"Adyntel, Clay check",https://www.adyntel.com/,,Both,Yes
+P171,Growth and digital presence,Running LinkedIn ads,B2B demand spend,,"Adyntel, Clay check",https://www.adyntel.com/,,Both,Yes
+P172,Growth and digital presence,Running TikTok ads,Consumer channel,,Adyntel,https://www.adyntel.com/,,Both,Yes
+P173,Growth and digital presence,Ad spend estimate or trend,Budget,,"Clay: Upspring, Adbeat",https://www.clay.com/integrations.md,,Stock,Yes
+P174,Growth and digital presence,Ad geographies and top YouTube placements,Target markets,,Clay,https://www.clay.com/integrations/signal-points.md,,Custom,Yes
+P175,Growth and digital presence,Change in ad network activity,New channel or pause,,Similarweb,https://www.similarweb.com/corp/sales/sales-signals/,Daily alerts,Stock,Yes
+P176,Growth and digital presence,App downloads and rankings,Product momentum,,"Sensor Tower, Appfigures",https://app.appfigures.com/products/sdk-intelligence,,Stock,Reported
+P177,Growth and digital presence,App store review activity,Product pain,,"Octolens, AppFollow",https://octolens.com/pricing,Plan dependent,Custom,Yes
+P178,Growth and digital presence,New online store launches,Nothing installed yet,,Store Leads,https://storeleads.app/,Weekly,Stock,Reported
+P179,Growth and digital presence,Store product count changes,Catalog growth,,"Store Leads, PredictLeads Products",https://storeleads.app/,Weekly,Custom,Yes
+P180,Growth and digital presence,Website content changes,Repositioning,,"Autobound, PredictLeads Website Changes, Clay custom, Visualping",https://www.autobound.ai/signals,Autobound monthly,Custom,Yes
+P181,Growth and digital presence,Pricing page changes,"New packaging, billing work",,"Clay custom, Visualping, or compare saved copies on the Wayback Machine",https://university.clay.com/lessons/types-of-signals-in-clay-signals-abm,You set it,Custom,Yes
+P182,Growth and digital presence,New subpage appears,"New line, region or program",,PredictLeads Subpages,https://predictleads.com/,,Custom,Yes
+P183,Growth and digital presence,"Compliance claim added (SOC 2, GDPR, HIPAA)",Moving upmarket,,"Clay custom, or the company's own trust page",https://university.clay.com/docs/custom-signals,You set it,Custom,Yes
+P184,Growth and digital presence,New code repository,New product work,,"PredictLeads GitHub, Autobound",https://predictleads.com/,Monthly,Custom,Yes
+P185,Growth and digital presence,Product Hunt launch,Early go to market,,"Autobound, PredictLeads startup posts",https://www.autobound.ai/signals,Daily,Stock,Yes
+P186,Growth and digital presence,New location opened,Local systems and staff,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P187,Growth and digital presence,New office in a new market,Expansion,,"PredictLeads, UserGems",https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P188,Growth and digital presence,Facility expansion,Capital spend,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P189,"News, events and partnerships",Product or feature launch,Go to market push,,"PredictLeads, UserGems, Clay, ZoomInfo, or a new page in the company's sitemap",https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P190,"News, events and partnerships",Product in development,Coming need,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P191,"News, events and partnerships",Partnership announced,New joint motion,,"PredictLeads, UserGems, ZoomInfo",https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P192,"News, events and partnerships",Partnership ends,Gap to fill,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P193,"News, events and partnerships",Integration shipped,Ecosystem bet,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P194,"News, events and partnerships",Signs a new client,Delivery load,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P195,"News, events and partnerships",Loses a client,Revenue pressure,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P196,"News, events and partnerships",Vendor or customer relationship shown on a site,Stack and peers,,PredictLeads Connections,https://predictleads.com/,,Custom,Yes
+P197,"News, events and partnerships",Receives an award,"Friendly opener, weak need",,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P198,"News, events and partnerships",Gets a named recognition,Weak need,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P199,"News, events and partnerships",Named as someone's competitor,Positioning fight,,PredictLeads,https://predictleads.com/blog/the-37-news-event-categories-that-signal-a-gtm-opportunity/,,Stock,Yes
+P200,"News, events and partnerships",Attending an upcoming event (predicted or confirmed),Date and place to meet,,"Vendelux, PredictLeads",https://vendelux.com/articles/best-b2b-event-intelligence-platforms-in-2026,,Stock,Yes
+P201,"News, events and partnerships",Attended an event before,Likely repeat,,Vendelux (5+ years history),https://vendelux.com/articles/best-b2b-event-intelligence-platforms-in-2026,,Stock,Yes
+P202,"News, events and partnerships",Speaking at a conference,Public priority,,Autobound,https://www.autobound.ai/signals,Monthly,Stock,Yes
+PR1,Relationships,Past colleague overlap with your team or backers,"Intro path, not need",,The Swarm,https://www.theswarm.com/,,Stock,Yes
+PR2,Relationships,Shared investor,Intro path,,The Swarm,https://www.theswarm.com/,,Stock,Yes
+PR3,Relationships,Shared school or alumni tie,Weak path,,The Swarm,https://www.theswarm.com/,,Stock,Yes
+P203,Relationships,"Colleague's connection, email or calendar tie",Warmest path,,"The Swarm, Sales Navigator TeamLink, Harmonic",https://www.theswarm.com/,,Stock,Yes
+P204,Relationships,A partner already has the account,Co-sell or intro,,Crossbeam (partner must join),https://insider.crossbeam.com/entry/the-2026-complete-guide-to-account-mapping,,Stock,Reported
+P205,Relationships,Lookalike of your best customer,"Fit, not timing",,"PredictLeads Similar Companies, Ocean.io",https://predictleads.com/,,Both,Yes
+PR4,Relationships,Competes with your best customer,Shares the pain,,UserGems Customer Competitors,https://help.usergems.com/article/signals-overview,,Both,Yes
+C1,"Safety, environment, labor and transport records",Site injury rate far above its industry,Safety program is failing,"Safety software, ergonomics, training",OSHA injury tracking data. CSV and ZIP download,https://www.osha.gov/Establishment-Specific-Injury-and-Illness-Data,"No fixed schedule, the 2025 file covers submissions 1/1 to 8/31/2026",Custom,Yes
+C2,"Safety, environment, labor and transport records",Site rate rose year over year,Recent change it has not absorbed,Safety consulting,OSHA injury tracking data. CSV and ZIP download,https://www.osha.gov/Establishment-Specific-Injury-and-Illness-Data,"No fixed schedule, the 2025 file covers submissions 1/1 to 8/31/2026",Custom,Yes
+C3,"Safety, environment, labor and transport records","One injury type repeats (case detail, some sites)",A fixable hazard,"Equipment makers, automation",OSHA injury tracking data. CSV and ZIP download,https://www.osha.gov/Establishment-Specific-Injury-and-Illness-Data,"No fixed schedule, the 2025 file covers submissions 1/1 to 8/31/2026",Custom,Yes
+C4,"Safety, environment, labor and transport records",Hours and headcount at one site,True site size,"Staffing, uniforms, benefits",OSHA injury tracking data. CSV and ZIP download,https://www.osha.gov/Establishment-Specific-Injury-and-Illness-Data,"No fixed schedule, the 2025 file covers submissions 1/1 to 8/31/2026",Custom,Yes
+C5,"Safety, environment, labor and transport records","Amputation, hospitalization or eye loss reported",Urgent hazard review,"Machine guarding, safety training",OSHA severe injury reports. Dashboard download,https://www.osha.gov/severeinjury,"""periodically""",Custom,Yes
+C6,"Safety, environment, labor and transport records",Mine accident count rising,Safety spend coming,"Safety tech, training",MSHA mine data. Pipe-delimited ZIP files,https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp,"Every Friday for most files, some quarterly or yearly",Custom,Yes
+C7,"Safety, environment, labor and transport records",New assessed violations,Compliance gap,"Compliance software, consultants",MSHA mine data. Pipe-delimited ZIP files,https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp,"Every Friday for most files, some quarterly or yearly",Custom,Yes
+C8,"Safety, environment, labor and transport records","Dust, noise or quartz samples high",Exposure control need,"Ventilation, monitoring, protective gear",MSHA mine data. Pipe-delimited ZIP files,https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp,"Every Friday for most files, some quarterly or yearly",Custom,Yes
+C9,"Safety, environment, labor and transport records",Contractor hours up at a mine,Outsourced work growing,Contractor management software,MSHA mine data. Pipe-delimited ZIP files,https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp,"Every Friday for most files, some quarterly or yearly",Custom,Yes
+C10,"Safety, environment, labor and transport records",New mine ID or status change,New operation needs vendors,"Equipment, services",MSHA mine data. Pipe-delimited ZIP files,https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp,"Every Friday for most files, some quarterly or yearly",Custom,Yes
+C11,"Safety, environment, labor and transport records",Facility newly in violation or inspected,Remediation and records need,"Environmental consultants, EHS software",EPA ECHO downloads. ZIP of CSV files,https://echo.epa.gov/tools/data-downloads,"Most weekly, sewer overflow daily, drinking water quarterly",Custom,Yes
+C12,"Safety, environment, labor and transport records",Formal enforcement case,Budget now exists,"Environmental law, engineering",EPA ECHO downloads. ZIP of CSV files,https://echo.epa.gov/tools/data-downloads,"Most weekly, sewer overflow daily, drinking water quarterly",Custom,Yes
+C13,"Safety, environment, labor and transport records",Discharge reports late or over limit,Water treatment or lab problem,"Treatment equipment, lab services",EPA ECHO downloads. ZIP of CSV files,https://echo.epa.gov/tools/data-downloads,"Most weekly, sewer overflow daily, drinking water quarterly",Custom,Yes
+C14,"Safety, environment, labor and transport records",Sewer overflow event,Capital fix pressure,"Utility engineering, sensors",EPA ECHO downloads. ZIP of CSV files,https://echo.epa.gov/tools/data-downloads,"Most weekly, sewer overflow daily, drinking water quarterly",Custom,Yes
+C15,"Safety, environment, labor and transport records",Hazardous waste violation,Waste handling gap,"Waste haulers, training",EPA ECHO downloads. ZIP of CSV files,https://echo.epa.gov/tools/data-downloads,"Most weekly, sewer overflow daily, drinking water quarterly",Custom,Yes
+C16,"Safety, environment, labor and transport records",Drinking water system violation,Public utility under pressure,"Water tech, engineering",EPA ECHO downloads. ZIP of CSV files,https://echo.epa.gov/tools/data-downloads,"Most weekly, sewer overflow daily, drinking water quarterly",Custom,Yes
+C17,"Safety, environment, labor and transport records",New carrier registration,"Needs insurance, gear, software now","Insurers, factoring, dispatch software",FMCSA Company Census File. Download from the federal data portal,https://catalog.data.gov/dataset/company-census-file,Daily from day-old data,Custom,Yes
+C18,"Safety, environment, labor and transport records",Truck or driver count crosses a threshold,Manual methods breaking,"Fleet and HR software, fuel cards",FMCSA Company Census File. Download from the federal data portal,https://catalog.data.gov/dataset/company-census-file,Daily from day-old data,Custom,Yes
+C19,"Safety, environment, labor and transport records",Poor safety review or inspection record,Risk of losing freight or cover,"Safety consultants, cameras",FMCSA Company Census File. Download from the federal data portal,https://catalog.data.gov/dataset/company-census-file,Daily from day-old data,Custom,Yes
+C20,"Safety, environment, labor and transport records",Company registers a new aircraft,Flight department spend,"Maintenance, insurance, charter services",FAA aircraft registry. ZIP download,https://www.faa.gov/licenses_certificates/aircraft_certification/aircraft_registry/releasable_aircraft_download/,,Custom,Reported
+C21,"Safety, environment, labor and transport records",Operator fleet skews old,Maintenance or replacement need,"Repair shops, lenders",FAA aircraft registry. ZIP download,https://www.faa.gov/licenses_certificates/aircraft_certification/aircraft_registry/releasable_aircraft_download/,,Custom,Reported
+C22,"Safety, environment, labor and transport records",Union election tally at a site,Employee relations strain,"HR consultants, communication tools",NLRB election results. CSV link,https://www.nlrb.gov/reports/graphs-data/recent-election-results,"Not stated, entries dated to the day of access",Custom,Yes
+C23,"Safety, environment, labor and transport records",Union certified,New contract administration work,"Labor law, scheduling and payroll software",NLRB election results. CSV link,https://www.nlrb.gov/reports/graphs-data/recent-election-results,"Not stated, entries dated to the day of access",Custom,Yes
+C24,"Safety, environment, labor and transport records",Mass layoff notice,"Cost cutting, work must still get done","Automation, outsourcing, outplacement",State WARN notices. XLSX and PDF,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/,Not stated,Custom,Yes
+C25,"Safety, environment, labor and transport records",Site closure notice,"Assets, lease and staff to move","Liquidators, outplacement, brokers",State WARN notices. XLSX and PDF,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/,Not stated,Custom,Yes
+C26,"Safety, environment, labor and transport records",Employer files for a specific job title,Hard-to-hire skill,"Nearshore teams, recruiters, training",DOL labor condition applications (H-1B and similar). Excel by fiscal year,https://www.dol.gov/agencies/eta/foreign-labor/performance,Quarterly,Custom,Yes
+C27,"Safety, environment, labor and transport records",New worksite city appears,Expansion,"Real estate, payroll, IT services",DOL labor condition applications (H-1B and similar). Excel by fiscal year,https://www.dol.gov/agencies/eta/foreign-labor/performance,Quarterly,Custom,Yes
+C28,"Safety, environment, labor and transport records",Plan participants grew,Headcount growth,HR and payroll software,Form 5500 benefit plan filings. ZIP by year,https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/public-disclosure/foia/form-5500-datasets,About the 1st of each month,Custom,Yes
+C29,"Safety, environment, labor and transport records",Named broker or provider on schedules,Who holds the account today,"Benefits brokers, recordkeepers",Form 5500 benefit plan filings. ZIP by year,https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/public-disclosure/foia/form-5500-datasets,About the 1st of each month,Custom,Yes
+C30,"Safety, environment, labor and transport records",Plan year end month,Renewal window,Benefits and retirement vendors,Form 5500 benefit plan filings. ZIP by year,https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/public-disclosure/foia/form-5500-datasets,About the 1st of each month,Custom,Yes
+C31,Health and life science records,New organization NPI,New practice setting up,"Practice software, billing, supplies",NPPES provider files. ZIP,https://download.cms.gov/nppes/NPI_Files.html,"Full file monthly, increments weekly",Custom,Yes
+C32,Health and life science records,New practice location added,Expansion,"Build-out, IT, staffing",NPPES provider files. ZIP,https://download.cms.gov/nppes/NPI_Files.html,"Full file monthly, increments weekly",Custom,Yes
+C33,Health and life science records,Organization deactivated,Closure or merger,"Records custodians, brokers",NPPES provider files. ZIP,https://download.cms.gov/nppes/NPI_Files.html,"Full file monthly, increments weekly",Custom,Yes
+C34,Health and life science records,New deficiency citations,Survey readiness gap,"Long-term care compliance, training",CMS nursing home citations and penalties. CSV and API,https://catalog.data.gov/dataset/health-deficiencies,Described as monthly,Custom,Reported
+C35,Health and life science records,Fine or payment denial,Money at stake now,"Staffing, clinical software",CMS nursing home citations and penalties. CSV and API,https://catalog.data.gov/dataset/health-deficiencies,Described as monthly,Custom,Reported
+C36,Health and life science records,Hospital's rates sit low against peers,Underpayment,Revenue cycle and contracting advisors,Hospital price transparency files. Each hospital posts its own machine-readable file,https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency,,Custom,Yes
+C37,Health and life science records,Hospital listed for a civil penalty,Compliance gap,Transparency vendors,Hospital price transparency files. Each hospital posts its own machine-readable file,https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency,,Custom,Yes
+C38,Health and life science records,A maker's payments concentrate in a specialty,Where it is promoting,Competing device or drug marketers,Open Payments,https://openpaymentsdata.cms.gov/,,Custom,No
+C39,Health and life science records,Organization reports a large breach,Security spend and review,"Security firms, forensics, cyber insurance",HHS breach portal (500 or more people). CSV export reported,https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf,,Custom,Reported
+C40,Health and life science records,Warning letter received,Quality system remediation,"Quality software, regulatory consultants","FDA warning letters and openFDA. XLSX for letters, API for openFDA",https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters,,Custom,Yes
+C41,Health and life science records,"Device, drug or food recall",Traceability problem,Traceability and quality vendors,"FDA warning letters and openFDA. XLSX for letters, API for openFDA",https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters,,Custom,Yes
+C42,Health and life science records,New 510(k) clearance,Product launch coming,"Commercialization, distributors, packaging","FDA warning letters and openFDA. XLSX for letters, API for openFDA",https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters,,Custom,Yes
+C43,Health and life science records,Sponsor registers a new trial,Vendor selection open or recent,"Research organizations, lab and patient logistics",ClinicalTrials.gov,https://clinicaltrials.gov/data-api/api,,Custom,No
+C44,Health and life science records,Trial adds sites or moves phase,Scale-up,"Site software, staffing",ClinicalTrials.gov,https://clinicaltrials.gov/data-api/api,,Custom,No
+C45,Health and life science records,New research award to a company or lab,Funded equipment and service need,"Lab suppliers, research software",NIH RePORTER. API,https://api.reporter.nih.gov/,,Custom,Yes
+C46,Health and life science records,Phase I award,Early technical build,"Prototyping, grant advisors",SBIR and STTR awards. CSV (about 65 MB without abstracts) and API,https://www.sbir.gov/data-resources,,Custom,Yes
+C47,Health and life science records,Phase II award,Commercialization budget,"Manufacturing partners, go-to-market services",SBIR and STTR awards. CSV (about 65 MB without abstracts) and API,https://www.sbir.gov/data-resources,,Custom,Yes
+C48,Financial filings,8-K shows an executive change,New leader reviews vendors,Most B2B vendors to that function,"SEC EDGAR APIs and search. JSON APIs with no key, plus nightly bulk ZIPs",https://www.sec.gov/search-filings/edgar-application-programming-interfaces,Near real time,Custom,Yes
+C49,Financial filings,8-K Item 1.05 cyber incident,Board-level security review,"Security, legal, communications","SEC EDGAR APIs and search. JSON APIs with no key, plus nightly bulk ZIPs",https://www.sec.gov/search-filings/edgar-application-programming-interfaces,Near real time,Custom,Yes
+C50,Financial filings,New risk language names a problem,Leadership now admits it,Whoever fixes that problem,"SEC EDGAR APIs and search. JSON APIs with no key, plus nightly bulk ZIPs",https://www.sec.gov/search-filings/edgar-application-programming-interfaces,Near real time,Custom,Yes
+C51,Financial filings,Filing reports a material weakness,Controls must be fixed,"Accounting firms, finance software","SEC EDGAR APIs and search. JSON APIs with no key, plus nightly bulk ZIPs",https://www.sec.gov/search-filings/edgar-application-programming-interfaces,Near real time,Custom,Yes
+C52,Financial filings,Cost or inventory ratio far from peers,Measurable inefficiency,Operations and finance vendors,"SEC EDGAR APIs and search. JSON APIs with no key, plus nightly bulk ZIPs",https://www.sec.gov/search-filings/edgar-application-programming-interfaces,Near real time,Custom,Yes
+C53,Financial filings,Filing mentions delayed spending or a new plan,Timing and priorities,Sellers who tailor to the plan,"SEC EDGAR APIs and search. JSON APIs with no key, plus nightly bulk ZIPs",https://www.sec.gov/search-filings/edgar-application-programming-interfaces,Near real time,Custom,Yes
+C54,Financial filings,Company files a private raise,New money,"Recruiting, software, office services",Form D private raises. Quarterly ZIP,https://www.sec.gov/data-research/sec-markets-data/form-d-data-sets,,Custom,Yes
+C55,Financial filings,Adviser assets cross a threshold,Operations outgrowing tools,"Wealth tech, compliance","Form ADV (investment advisers). CSV history, current on the adviser disclosure site",https://www.sec.gov/foia-services/frequently-requested-documents/form-adv-data,,Custom,Reported
+C56,Financial filings,Adviser changes services or custodian,Migration work,Integration and transition services,"Form ADV (investment advisers). CSV history, current on the adviser disclosure site",https://www.sec.gov/foia-services/frequently-requested-documents/form-adv-data,,Custom,Reported
+C57,Financial filings,Bank ratios are outliers against peers,Efficiency or deposit pressure,"Banking software, consultants",FDIC BankFind. API,https://api.fdic.gov/banks/docs,,Custom,Yes
+C58,Financial filings,Branches opening or closing,Network change,"Facilities, security, signage",FDIC BankFind. API,https://api.fdic.gov/banks/docs,,Custom,Yes
+C59,Financial filings,Merger or structure change,System consolidation,"Core conversion, IT services",FDIC BankFind. API,https://api.fdic.gov/banks/docs,,Custom,Yes
+C60,Financial filings,Loan delinquency rising against peers,Collections and risk need,Collections and analytics vendors,NCUA credit union call reports. Quarterly ZIP and a web service,https://ncua.gov/analysis/credit-union-corporate-call-report-data,,Custom,Reported
+C61,Financial filings,Complaints spike for a firm,Service process breaking,"Contact center, dispute software",CFPB complaint database. CSV and API,https://www.consumerfinance.gov/data-research/consumer-complaints/,Generally daily,Custom,Yes
+C62,Financial filings,One complaint theme dominates,A specific broken step,Vendors for that step,CFPB complaint database. CSV and API,https://www.consumerfinance.gov/data-research/consumer-complaints/,Generally daily,Custom,Yes
+C63,Financial filings,Business just received an SBA loan,Buying equipment or expanding,"Equipment, software, contractors",SBA 7(a) and 504 loan data,https://data.sba.gov/,,Custom,No
+C64,"Government money, contracts and approvals",Solicitation posted in your category,Agency is buying now,"Teaming partners, proposal services","SAM.gov opportunities API. API with a public key from a SAM.gov account, date range of one year at most",https://open.gsa.gov/api/get-opportunities-public-api/,Active notices daily,Custom,Yes
+C65,"Government money, contracts and approvals",Award names a winner,Winner must deliver and staff up,"Subcontractors, compliance, staffing","SAM.gov opportunities API. API with a public key from a SAM.gov account, date range of one year at most",https://open.gsa.gov/api/get-opportunities-public-api/,Active notices daily,Custom,Yes
+C66,"Government money, contracts and approvals",Set-aside and deadline fit the company,Bid it may miss,Capture consultants,"SAM.gov opportunities API. API with a public key from a SAM.gov account, date range of one year at most",https://open.gsa.gov/api/get-opportunities-public-api/,Active notices daily,Custom,Yes
+C67,"Government money, contracts and approvals",Deadline extended or amended,Weak competition or confusion,Proposal help,"SAM.gov opportunities API. API with a public key from a SAM.gov account, date range of one year at most",https://open.gsa.gov/api/get-opportunities-public-api/,Active notices daily,Custom,Yes
+C68,"Government money, contracts and approvals",New federal award to a company,Delivery work and new rules,"Compliance, staffing, software",USAspending,https://api.usaspending.gov/,,Custom,Yes
+C69,"Government money, contracts and approvals",Contract period ends soon,Recompete coming,"Competitors, capture advisors",USAspending,https://api.usaspending.gov/,,Custom,Yes
+C70,"Government money, contracts and approvals",Company appears as a subawardee,Proven subcontractor,"Primes seeking partners, lenders",USAspending,https://api.usaspending.gov/,,Custom,Yes
+C71,"Government money, contracts and approvals",Audit finding at a nonprofit or government,Must fix before next audit,"Accounting, grants and finance software","Federal Audit Clearinghouse single audits. CSV downloads and API, public domain",https://www.fac.gov/data/,,Custom,Yes
+C72,"Government money, contracts and approvals",Revenue jumped or fell,Capacity change,Fundraising and finance vendors,IRS Form 990 downloads. XML ZIPs with CSV index,https://www.irs.gov/charities-non-profits/form-990-series-downloads,No schedule stated,Custom,Yes
+C73,"Government money, contracts and approvals",Named outside contractors and fees,Spend on your category,Competing vendors,IRS Form 990 downloads. XML ZIPs with CSV index,https://www.irs.gov/charities-non-profits/form-990-series-downloads,No schedule stated,Custom,Yes
+C74,"Government money, contracts and approvals",Program spending shifted,New priority,"Program software, consultants",IRS Form 990 downloads. XML ZIPs with CSV index,https://www.irs.gov/charities-non-profits/form-990-series-downloads,No schedule stated,Custom,Yes
+C75,"Government money, contracts and approvals",Firm holds or gains a set-aside certification,Entering federal work,"Capture, accounting, compliance",SBA small business certifications,https://pronet.sba.gov,,Custom,Reported
+C76,"Government money, contracts and approvals",Product in initial implementation,Heavy compliance work now,"Assessors, security tooling","FedRAMP marketplace. JSON and CSV export, including filtered results",https://www.fedramp.gov/marketplace/changelog/,,Custom,Yes
+C77,"Government money, contracts and approvals",Offering in remediation or with a corrective plan,Findings to close,Security remediation services,"FedRAMP marketplace. JSON and CSV export, including filtered results",https://www.fedramp.gov/marketplace/changelog/,,Custom,Yes
+C78,"Government money, contracts and approvals",Defense contractor still owes self-assessment,Phase I duties remain,"Readiness consultants, managed IT",CMMC,https://www.executivegov.com/articles/cmmc-2026-program-status-post-phase-ii-suspension-cyber-dow,,Custom,Reported
+C79,"Energy, utilities and communications","Proposed generator, solar or storage",Project needs vendors,"Engineering, equipment, finance",EIA-860 power plants. ZIP,https://www.eia.gov/electricity/data/eia860/,"Annual, plus a monthly preliminary series",Custom,Yes
+C80,"Energy, utilities and communications",Unit planned to retire,Replacement or demolition,"Developers, decommissioning",EIA-860 power plants. ZIP,https://www.eia.gov/electricity/data/eia860/,"Annual, plus a monthly preliminary series",Custom,Yes
+C81,"Energy, utilities and communications",New grid connection request,Early-stage project,"Land, engineering, equipment",Berkeley Lab's grid connection queue data,https://emp.lbl.gov/queues,,Custom,No
+C82,"Energy, utilities and communications",Company files in a new energy docket,Regulatory project starting,"Consultants, legal",FERC eLibrary,https://www.ferc.gov/ferc-online/elibrary,,Custom,No
+C83,"Energy, utilities and communications",Nuclear event report at a licensee,Corrective action work,"Nuclear services, inspection",NRC event reports,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/index.html,,Custom,Yes
+C84,"Energy, utilities and communications",Pipeline incident,Integrity spend,"Inspection, monitoring",PHMSA pipeline incident data,https://www.phmsa.dot.gov/data-and-statistics,,Custom,No
+C85,"Energy, utilities and communications","Station or cable public file activity, such as ad orders",Who is buying airtime,"Media sellers, ad services",FCC public files,https://publicfiles.fcc.gov/,,Custom,Yes
+C86,Education,School or library posts a Form 470 request,Buying network services now,"Network, security, managed IT",USAC E-Rate open data (Forms 470 and 471). Download and API,https://opendata.usac.org/,,Custom,Reported
+C87,Education,Funding requested or committed,Budget and incumbent,Competing providers,USAC E-Rate open data (Forms 470 and 471). Download and API,https://opendata.usac.org/,,Custom,Reported
+C88,Education,Enrollment or completion falling against peers,Revenue pressure,Enrollment and student success vendors,"College Scorecard API with key, 1,000 requests an hour",https://collegescorecard.ed.gov/data/api-documentation/,,Custom,Yes
+C89,Education,College placed on heightened cash monitoring,Financial and process strain,Finance and compliance services,Federal Student Aid data center reports,https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-23/federal-student-aid-posts-updated-reports-fsa-data-center,,Custom,Reported
+C90,"Recalls, breaches and security notices",Company runs a product newly listed (needs your own tech detection),Patch deadline pressure,Security services,CISA Known Exploited Vulnerabilities. CSV and JSON,https://www.cisa.gov/known-exploited-vulnerabilities-catalog,,Custom,Yes
+C91,"Recalls, breaches and security notices",Company filed a breach notice,Security and legal review,"Security, privacy counsel, insurers",California Attorney General breach list. CSV,https://oag.ca.gov/privacy/databreach/list,,Custom,Yes
+C92,"Recalls, breaches and security notices",Consumer product recalled,"Returns, testing, supplier change","Test labs, reverse logistics","CPSC recall API. REST, XML or JSON, no key mentioned",https://www.cpsc.gov/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information,,Custom,Yes
+C93,"Recalls, breaches and security notices",Vehicle or part recall,Supplier quality and dealer workload,"Quality vendors, dealer tools",NHTSA recalls and complaints. Flat files and API,https://www.nhtsa.gov/nhtsa-datasets-and-apis,,Custom,Reported
+C94,"Recalls, breaches and security notices",Complaint count spikes on a model,Issue before a recall,Warranty analytics,NHTSA recalls and complaints. Flat files and API,https://www.nhtsa.gov/nhtsa-datasets-and-apis,,Custom,Reported
+C95,"Recalls, breaches and security notices",Company served a 60-day chemical notice,Testing and relabeling,"Test labs, counsel, compliance software","California Proposition 65 notices. Search page, records from 1988, no export mentioned",https://oag.ca.gov/prop65/60-day-notice-search,,Custom,Yes
+C96,"Recalls, breaches and security notices","New producer, wholesaler or importer permit",New beverage business,"Packaging, distribution, software, insurance",TTB alcohol permittee lists. CSV and JSON,https://www.ttb.gov/public-information/foia/list-of-permittees,Weekly,Custom,Yes
+C97,State and local records,New company registered,Needs basics,"Banks, payroll, insurance",New entity and tax permit files. Open data API or CSV,https://data.colorado.gov/api/views/4ykn-tg5h.json,,Custom,Yes
+C98,State and local records,Existing taxpayer adds a new outlet,Expansion,"Point of sale, signage, security",New entity and tax permit files. Open data API or CSV,https://data.colorado.gov/api/views/4ykn-tg5h.json,,Custom,Yes
+C99,State and local records,New liquor license application,Venue opening soon,"Point of sale, suppliers, insurers","California alcohol license daily export. CSV ZIP, each business day at 7 a.m",https://www.abc.ca.gov/licensing/licensing-reports/,,Custom,Yes
+C100,State and local records,License surrendered or status changed,Sale or closure,"Brokers, competing suppliers","California alcohol license daily export. CSV ZIP, each business day at 7 a.m",https://www.abc.ca.gov/licensing/licensing-reports/,,Custom,Yes
+C101,State and local records,Newly licensed contractor,Setting up the business,"Estimating software, bonding, supplies","Contractor license boards. Lists by class, county, city or zip",https://www.cslb.ca.gov/onlineservices/dataportal/,,Custom,Yes
+C102,State and local records,License class held or added,New line of work,"Distributors, training","Contractor license boards. Lists by class, county, city or zip",https://www.cslb.ca.gov/onlineservices/dataportal/,,Custom,Yes
+C103,State and local records,Large permit at a commercial address,Build project funded,"Suppliers, furniture, security, IT cabling",City building permits. API,https://data.cityofchicago.org/api/views/ydr8-5enu.json,,Custom,Yes
+C104,State and local records,Contractor's permit count jumping,Capacity strain,"Staffing, field software, equipment rental",City building permits. API,https://data.cityofchicago.org/api/views/ydr8-5enu.json,,Custom,Yes
+C105,State and local records,"Permit text names a system (solar, elevator, boiler)",Specific equipment work,"Makers, inspectors, maintenance firms",City building permits. API,https://data.cityofchicago.org/api/views/ydr8-5enu.json,,Custom,Yes
+C106,State and local records,Long permit processing time,Project delay,Permit expediters,City building permits. API,https://data.cityofchicago.org/api/views/ydr8-5enu.json,,Custom,Yes
+C107,State and local records,New violation at a restaurant,"Cleanliness, pest or equipment problem","Pest control, refrigeration, food safety software",Health inspections. API,https://data.cityofnewyork.us/api/views/43nn-pn8j.json,Daily,Custom,Yes
+C108,State and local records,"Restaurant applied for a permit, not yet inspected",Pre-opening,"Point of sale, suppliers, payroll",Health inspections. API,https://data.cityofnewyork.us/api/views/43nn-pn8j.json,Daily,Custom,Yes
+C109,State and local records,"Residential permits rising in a county (market filter, not a company fact)",Local demand growing,"Trades, suppliers, lenders","Census Building Permits Survey, monthly, to place level",https://www.census.gov/construction/bps/index.html,,Custom,Yes
+C110,State and local records,"Council agenda approves a study, budget or request for proposals",Purchase ahead of the bid,Anyone selling to cities,The city's agenda portal,https://webapi.legistar.com/Home/Examples,,Custom,No
+C111,State and local records,Building is on New York City's Local Law 97 list,Emissions reporting and retrofit,"Energy retrofit, engineering","Borough PDFs, reports due May 1 each year",https://www.nyc.gov/LL97,,Custom,Reported
+C112,State and local records,New equipment lien (UCC filing),Just bought equipment,"Maintenance, supplies, insurance","State lien filings, by search or bulk purchase. Some states need a license",https://sos.state.mn.us/business-liens/ucc-cns-tax-liens-help/how-to-purchase-ucc-data,,Custom,Reported
+C113,State and local records,Older lien nearing lapse (check the state's term),Refinance or replace window,"Equipment finance, dealers","State lien filings, by search or bulk purchase",,,Custom,No
+C114,State and local records,Commercial property changes hands,New owner reviews vendors,"Property services, security, lenders",County property records,,,Custom,No
+C115,"Courts, patents and trademarks","Company newly sued on a theme, such as website access or wage claims",Exposure to fix,Compliance vendors (leave the lawsuit out of the copy),CourtListener and RECAP. REST API,https://wiki.free.law/c/courtlistener/help/api/rest/v4/overview,,Custom,Yes
+C116,"Courts, patents and trademarks",A competitor or supplier files for bankruptcy,Customers or supply in motion,Sales and sourcing services,CourtListener and RECAP. REST API,https://wiki.free.law/c/courtlistener/help/api/rest/v4/overview,,Custom,Yes
+C117,"Courts, patents and trademarks",Patent suit filed,Legal spend,"Legal services, research",CourtListener and RECAP. REST API,https://wiki.free.law/c/courtlistener/help/api/rest/v4/overview,,Custom,Yes
+C118,"Courts, patents and trademarks",New trademark application,New product or brand,"Packaging, agencies, counsel",USPTO Open Data Portal. API key behind a registered account since June 2026 (reported),https://www.uspto.gov/about-us/news-updates/uspto-open-data-portal-require-registration-access-beginning-june-18-2026,,Custom,Reported
+C119,"Courts, patents and trademarks",Patent filings shift to a new area,Research direction,"Lab, testing, patent services",USPTO Open Data Portal. API key behind a registered account since June 2026 (reported),https://www.uspto.gov/about-us/news-updates/uspto-open-data-portal-require-registration-access-beginning-june-18-2026,,Custom,Reported
+C120,Trade and supply chain,Import volume surges or drops,Demand or supply change,"Freight, warehousing, finance","Customs records of shipments, searchable at ImportYeti",https://www.law.cornell.edu/cfr/text/19/103.31,,Custom,Yes
+C121,Trade and supply chain,Supplier switch,Sourcing in motion,"Sourcing agents, inspectors","Customs records of shipments, searchable at ImportYeti",https://www.law.cornell.edu/cfr/text/19/103.31,,Custom,Yes
+C122,Trade and supply chain,First shipments from a new country,New tariff and compliance work,Customs brokers,"Customs records of shipments, searchable at ImportYeti",https://www.law.cornell.edu/cfr/text/19/103.31,,Custom,Yes
+C123,Trade and supply chain,Heavy use of one port,Disruption risk there,"Forwarders, drayage","Customs records of shipments, searchable at ImportYeti",https://www.law.cornell.edu/cfr/text/19/103.31,,Custom,Yes
+C124,Trade and supply chain,Imports of a product code shift in a state or port,Market pressure on that sector,Advisors to that sector,Census trade API,https://www.census.gov/data/developers/data-sets/international-trade.html,,Custom,Yes
+C126,Certifications and trust pages,Subprocessor list names a vendor,What they use today,Competing or adjacent vendors,Company trust page,,,Custom,No
+C127,Certifications and trust pages,ISO certificate held,Audit cycle,Compliance vendors,"IAF CertSearch, account needed",https://support.iafcertsearch.org,,Custom,Reported
+C128,Certifications and trust pages,B Corp listed,Impact reporting work,Sustainability vendors,The B Corp directory,https://www.bcorporation.net/en-us/find-a-b-corp/,,Custom,No
+C130,The company's own website,"Prices replaced by ""contact sales""",Moving upmarket,Sales tools,"The pricing page, against saved copies on the Wayback Machine",,,Custom,Yes
+C132,The company's own website,New location page,Expansion,"Local services, recruiting",Sitemap,,,Custom,Yes
+C133,The company's own website,Help docs add single sign-on or audit logs,Selling to enterprise,"Compliance, security",Docs site,,,Custom,Yes
+C134,The company's own website,Changelog slows sharply,Capacity problem,Development services,Changelog page,,,Custom,Yes
+C135,The company's own website,Repeated status page incidents,Reliability pain,"Monitoring, infrastructure","The company's status page. Many run on Atlassian Statuspage, which has an API",https://www.atlassian.com/software/statuspage,,Custom,Yes
+C136,The company's own website,Accessibility errors on key pages,Legal and usability risk,Accessibility vendors,"WAVE API, $0.025 to $0.04 a credit",https://wave.webaim.org/api/,,Custom,Yes
+C137,The company's own website,Poor real-user speed,Lost conversions,Web performance,"Chrome UX Report API, no charge, 150 queries a minute, daily",https://developer.chrome.com/docs/crux/api,,Custom,Yes
+C138,The company's own website,Low lab performance or search scores,Site needs work,Web and SEO agencies,PageSpeed Insights API with key,https://developers.google.com/speed/docs/insights/v5/get-started,,Custom,Yes
+C139,The company's own website,Weak security headers,Web security gap,Security firms,MDN Observatory,https://developer.mozilla.org/en-US/observatory,,Custom,Yes
+C140,The company's own website,"No DMARC record, or policy set to none",Spoofing and delivery risk,"Email security, deliverability",A DNS lookup,https://support.google.com/a/answer/81126,,Custom,Yes
+C141,The company's own website,SPF or DKIM missing,Mail may be filtered,Same,DNS lookup,,,Custom,Yes
+C142,The company's own website,"New subdomain such as ""app"" or ""partners""",New system or program,Integration vendors,Certificate logs at crt.sh,https://crt.sh/,,Custom,No
+C143,The company's own website,robots.txt blocks AI crawlers,Content control concern,AI search and licensing advisors,Robots.txt,,,Custom,Yes
+C144,The company's own website,No structured data on product or location pages,Search visibility gap,SEO and AI search agencies,Page source,,,Custom,Yes
+C149,The company's own website,Dealer or partner page lists many partners,Channel to manage,Partner software,"The company's website, read by an AI agent",,,Custom,Yes
+C150,The company's own website,Partner added or removed,Strategy change,Adjacent vendors,"The partner page, against saved copies on the Wayback Machine",,,Custom,Yes
+C151,The company's own website,"Long, complex PDF manuals",Support burden,Documentation and support AI,The company's website and its dealers' sites,,,Custom,Yes
+C152,The company's own website,Terms or privacy page adds AI use or new processors,New data practice,Privacy and AI governance,"The terms or privacy page, against saved copies on the Wayback Machine",,,Custom,Yes
+C153,The company's own website,Team page adds or drops leaders,Leadership change,Function vendors,"The team page, against saved copies on the Wayback Machine",,,Custom,Yes
+C154,The company's own website,Blog or newsletter stopped,Marketing capacity gap,Content agencies,Dates on the blog or newsletter archive,,,Custom,Yes
+C155,The company's own website,Webinar or event series launched,Demand spend,Event and video vendors,Events page,,,Custom,Yes
+C156,The company's own website,Public roadmap lists a gap you fill,Build or buy moment,Embedded product vendors,Roadmap page,,,Custom,Yes
+C158,The company's own website,"No online booking, quoting or chat",Manual intake,Scheduling and quoting software,"The company's website, read by an AI agent",,,Custom,Yes
+C159,Local and physical,"Few reviews for its age, or rating slipping",Reputation need,Review tools,"Google Places API, priced per 1,000 calls. Its terms limit what you can store",https://developers.google.com/maps/billing-and-pricing/pricing,,Custom,Yes
+C160,Local and physical,"Review text repeats one theme (wait, phone, billing)",Specific operating fault,"Phone, scheduling, billing vendors","Google Places API, or Yelp's with a 24-hour storage limit",,,Custom,No
+C161,Local and physical,Hours changed or cut,Staffing strain,"Staffing, scheduling",Map listing,,,Custom,No
+C162,Local and physical,Location count grew,Multi-site problems,Multi-location software,Site locator,,,Custom,No
+C163,Local and physical,Photos show dated signage or gear,Refresh due,"Signage, equipment",Listing photos. Check the terms,,,Custom,No
+C164,Local and physical,"Roof, lot or yard visible from imagery","Solar, paving or security fit",Trades,Street and satellite imagery. Google bars bulk downloads,,,Custom,No
+C165,Local and physical,Franchise disclosure shows units opened and closed,Growth or churn in a system,Franchise services,Minnesota's and Wisconsin's franchise filing search,https://apps.dfi.wi.gov/apps/FranchiseSearch/,,Custom,Reported
+C166,Local and physical,Disclosure names required suppliers and fees,Who controls the purchase,Sellers to franchisors,Minnesota's and Wisconsin's franchise filing search,,,Custom,No
+C167,Local and physical,Space listed for lease or sale,Move coming,"Movers, IT, furniture",Commercial listing sites. Check the terms,,,Custom,No
+C168,Local and physical,Fleet size from the trucking registry,Fleet spend,"Fuel, tires, vehicle tracking",FMCSA Company Census File,,,Custom,No
+C169,Marketplaces and communities,Product rating dropping on Amazon,Quality or listing problem,Marketplace agencies,"Amazon listings, read by hand. The terms bar data tools",https://www.amazon.com,,Custom,Reported
+C170,Marketplaces and communities,Many third-party sellers on a brand's listings,Channel control problem,Brand protection,"Amazon listings, read by hand. The terms bar data tools",,,Custom,No
+C171,Marketplaces and communities,Store app reviews complain about a tool,Ready to switch,Competing app makers,Shopify app store reviews. Check the terms,https://apps.shopify.com,,Custom,No
+C172,Marketplaces and communities,Company posts an Upwork job for a task,Budget for that task,"Agencies, software","Upwork, read by hand. The terms bar scraping bots",https://support.upwork.com/hc/en-us/articles/43342677368467,,Custom,Reported
+C174,Marketplaces and communities,Trustpilot or BBB complaints cluster,Service failure,Support and dispute tools,Trustpilot and BBB pages. Check the terms,https://www.trustpilot.com,,Custom,No
+C175,Marketplaces and communities,Public code repository shows heavy open issues or a migration,Engineering pain,Developer tools,"GitHub, for research only. Its terms bar using the data for unsolicited email",https://github.com,,Custom,Yes
+C178,Marketplaces and communities,Company newly on an association member list,Entering a market,Vendors to that trade,"Association directory, check terms",,,Custom,No
+C179,Marketplaces and communities,Company sponsors or speaks at an event,Current priority and budget,Adjacent vendors,Event pages,,,Custom,No
+C181,Your own data,A benchmark calculated about the prospect,They rank poorly on something measurable,You,"Exports from your CRM, product, billing and support",,As often as the export runs,Custom,Yes
+C184,Your own data,A support ticket theme from customers,Similar companies have it too,You,"Exports from your CRM, product, billing and support",,As often as the export runs,Custom,Yes
+C186,Your own data,Competitor contract date heard on a call,Renewal window,You,"Exports from your CRM, product, billing and support",,As often as the export runs,Custom,Yes
+C187,Your own data,Customers' named vendors and partners,Warm context,You,"Exports from your CRM, product, billing and support",,As often as the export runs,Custom,Yes
+C189,Your own data,Old form fill or event scan never worked,Prior interest,You,"Exports from your CRM, product, billing and support",,As often as the export runs,Custom,Yes
+C190,Your own data,Customer has one product but not the second,Upsell,You,"Exports from your CRM, product, billing and support",,As often as the export runs,Custom,Yes
+C191,"UK, EU and Canada","UK company filing, officer or status change",Change event,Most vendors,Companies House API,https://developer.company-information.service.gov.uk/overview,,Custom,Yes
+C192,"UK, EU and Canada",UK public tender or award,Buying or delivering,Bid and delivery vendors,"Contracts Finder API, with daily CSV",https://www.contractsfinder.service.gov.uk/apidocumentation,,Custom,Yes
+C193,"UK, EU and Canada",EU tender or award,Same,Same,"TED Search API, no key needed",https://docs.ted.europa.eu/api/latest/index.html,,Custom,Yes
+C194,"UK, EU and Canada",Canadian tender or award,Same,Same,CanadaBuys downloads,https://canadabuys.canada.ca/en/tender-opportunities,,Custom,Yes
+C195,"UK, EU and Canada",British improvement or prohibition notice,Safety fix needed,Safety vendors,"HSE register, published 5 weeks after service, kept 5 years",https://www.hse.gov.uk/enforce/find-an-improvement-or-prohibition-notice.htm,,Custom,Yes
+C196,"UK, EU and Canada",UK food hygiene rating is low,Kitchen compliance,Food safety vendors,"Food Standards Agency API, free, no key",https://api.ratings.food.gov.uk/help,,Custom,Yes
+C197,"UK, EU and Canada",English care provider rating falls,Inspection recovery,Care software and consultants,"Care Quality Commission API daily, files weekly or monthly, Open Government Licence",https://www.cqc.org.uk/about-us/transparency/using-cqc-data,,Custom,Yes

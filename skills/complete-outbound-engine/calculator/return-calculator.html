@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Outbound return calculator</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light dark;--bg:light-dark(#ECE8E2,#2D2D2D);--card:light-dark(#FFFFFF,#3D3D3D);--ink:light-dark(#2D2D2D,#ECE8E2);--soft:light-dark(#535E69,#B8B8B8);--line:light-dark(#D8D2C2,#5C5C5C);--hot:#FFCC66}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+html{scroll-padding-top:72px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;font-variant-ligatures:no-contextual}
+main{max-width:1240px;margin:auto;padding:0 max(4vw,16px)}
+h1{font-size:clamp(32px,5.2vw,52px);line-height:1.08;letter-spacing:-.022em;margin:0 0 20px;max-width:20ch;text-wrap:balance}
+h3{font-size:21px;line-height:1.3;letter-spacing:-.008em;margin:46px 0 12px;max-width:44ch;text-wrap:balance}
+p,ul{margin:0 0 14px;max-width:58ch}
+.soft{color:var(--soft)}
+ul{padding-left:22px}
+li{margin-bottom:7px}
+li::marker{color:var(--soft)}
+li>p{margin-bottom:6px}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--soft)}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px}
+.tw{padding:6px 20px;margin:0 0 20px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+th{text-align:left;font-size:14px;color:var(--soft);font-weight:600;padding:12px 18px 10px 0;vertical-align:bottom}
+td{border-top:1px solid var(--line);padding:12px 18px 12px 0;vertical-align:top}
+th:last-child,td:last-child{padding-right:0}
+.stack td:first-child{font-weight:600}
+main{padding-bottom:90px}
+@media(max-width:760px){
+.stack thead{display:none}
+.stack tr{display:block;padding:12px 0;border-top:1px solid var(--line)}
+.stack tbody tr:first-child{border-top:0}
+.stack td{display:block;border:0;padding:2px 0;width:auto!important}
+.stack td:first-child{font-size:16px}
+.stack td[data-l]::before{content:attr(data-l) ": ";color:var(--soft);font-weight:600}
+.tw{padding:4px 16px}
+h3{font-size:20px;margin-top:38px}
+}
+[hidden]{display:none!important}
+.big{font-size:clamp(30px,4.6vw,46px);line-height:1.1;letter-spacing:-.02em;max-width:22ch;padding-top:clamp(28px,4vw,52px)}
+.btn{font:600 15px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;white-space:nowrap;color:var(--ink);background:var(--card);border:1px solid var(--soft);border-radius:10px;padding:10px 16px;min-height:44px;cursor:pointer}
+.btn:hover{border-color:var(--ink)}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+label{display:block;font-size:14px;font-weight:600;color:var(--soft)}
+input,select{display:block;width:100%;min-height:44px;margin-top:5px;font:500 16px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--soft);border-radius:10px;padding:8px 12px}
+input:disabled{opacity:.45}
+.in{display:flex;align-items:center;gap:8px;margin-top:5px}
+.in input{margin:0;flex:1}
+.in i{font-style:normal;font-size:16px;color:var(--ink)}
+.calc form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,3vw,40px);padding:22px 24px 12px;margin:26px 0 18px}
+fieldset{border:0;margin:0;padding:0}
+legend{font-weight:700;font-size:17px;padding:0;margin-bottom:12px}
+fieldset label{margin-bottom:14px}
+.answer{background:var(--hot);color:#2D2D2D;border-radius:14px;padding:clamp(20px,3vw,32px);margin-bottom:20px}
+.answer p{max-width:70ch;margin:0;font-size:17px}
+.answer .big{padding:4px 0 10px;font-size:clamp(26px,3.6vw,38px);font-weight:600;max-width:none}
+.answer .big b{font-size:1.5em;font-weight:700}
+.gauge{margin-top:34px}
+.track{position:relative;height:16px;border-radius:8px;background:rgba(255,255,255,.55)}
+.track span{position:absolute;top:0;bottom:0}
+.band{left:41.67%;width:41.67%;background:rgba(45,45,45,.24)}
+.tick{left:16.67%;width:2px;background:#2D2D2D}
+.mark{width:26px;height:26px;margin:-5px 0 0 -13px;border-radius:50%;background:#2D2D2D;border:4px solid #fff;bottom:auto!important}
+.keys{position:relative;height:42px;margin-top:10px;font-size:14px;font-weight:600}
+.keys span{position:absolute;white-space:nowrap}
+.keys .mid{transform:translateX(-50%)}
+.keys .end{transform:translateX(-100%)}
+.pays td{font-weight:600}
+#roi-table td{font-variant-numeric:tabular-nums}
+#roi-table td:first-child{width:24%}
+.after{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,5vw,72px)}
+.after h3{margin-top:22px}
+.solo{padding-top:clamp(28px,5vw,60px)}
+.solo>p{font-size:18px}
+@media(max-width:960px){
+.calc form{grid-template-columns:minmax(0,1fr);gap:14px}
+.after{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:760px){
+.keys .mid{transform:translateX(-50%);top:20px}
+}
+@media(min-width:961px){
+html{scroll-padding-top:136px}
+}
+@media(max-width:960px){
+html{scroll-padding-top:66px}
+}
+</style></head><body>
+<main class="solo"><h1>What would this campaign be worth?</h1><p>Put in what a customer pays and what the campaign costs. It shows the reply rate where you break even, and what four different results would bring.</p><div class="calc">
+<form id="roi" class="card" autocomplete="off">
+<fieldset><legend>What a customer is worth</legend>
+<label for="roi-price">A new customer pays<span class="in"><i>$</i><input id="roi-price" type="number" inputmode="decimal" min="0" step="any" value="2500"></span></label>
+<label for="roi-per">How they pay<select id="roi-per"><option value="12">Every month (MRR)</option><option value="1">Every year (ARR or ACV)</option><option value="0">Once</option></select></label>
+<label for="roi-years">Years they stay<input id="roi-years" type="number" inputmode="decimal" min="0" step="any" value="3"></label>
+<label for="roi-margin">Left after delivering it<span class="in"><input id="roi-margin" type="number" inputmode="decimal" min="0" max="100" step="any" value="75"><i>%</i></span></label></fieldset>
+<fieldset><legend>The campaign</legend>
+<label for="roi-people">New people a month<input id="roi-people" type="number" inputmode="numeric" min="0" step="any" value="2000"></label>
+<label for="roi-months">Months sending<input id="roi-months" type="number" inputmode="numeric" min="1" step="1" value="6"></label>
+<label for="roi-cost">Cost a month, all in<span class="in"><i>$</i><input id="roi-cost" type="number" inputmode="decimal" min="0" step="any" value="4000"></span></label>
+<label for="roi-setup">One-time setup<span class="in"><i>$</i><input id="roi-setup" type="number" inputmode="decimal" min="0" step="any" value="0"></span></label></fieldset>
+<fieldset><legend>From a yes to a customer</legend>
+<label for="roi-book">Interested people who book<span class="in"><input id="roi-book" type="number" inputmode="decimal" min="0" max="100" step="any" value="22"><i>%</i></span></label>
+<label for="roi-held">Meetings that happen<span class="in"><input id="roi-held" type="number" inputmode="decimal" min="0" max="100" step="any" value="75"><i>%</i></span></label>
+<label for="roi-close">Of those, who become customers<span class="in"><input id="roi-close" type="number" inputmode="decimal" min="0" max="100" step="any" value="10"><i>%</i></span></label>
+<label for="roi-buyer">Who you're writing to<select id="roi-buyer"><option value="">A mix, or not sure</option><option value="3.9|Executives at companies of up to 50 people|129,726">Executives at small companies</option><option value="2.2|Finance|12,006">Finance</option><option value="1.9|IT|2,597">IT</option><option value="0.8|Engineering|3,735">Engineering</option><option value="0|In-house lawyers|1,031">In-house lawyers</option><option value="0.8|People at companies over 500 staff|48,045">Companies over 500 staff</option></select></label></fieldset>
+</form>
+<section class="answer" aria-live="polite"><p>You break even at</p><p class="big"><b id="roi-even">1.8</b> interested for every 1,000 people</p><p id="roi-say"></p>
+<div class="gauge" aria-hidden="true"><div class="track"><span class="band"></span><span class="tick"></span><span class="mark" id="roi-mark"></span></div><div class="keys"><span style="left:0">0</span><span style="left:16.67%">1, the bar</span><span class="mid" style="left:41.67%">2.5, average</span><span class="mid" style="left:80%">5, good</span><span class="end" style="left:100%">6 or more</span></div></div></section>
+<div class="tw card"><table class="stack" id="roi-table"><thead><tr><th scope="col">Interested for every 1,000</th><th scope="col">Interested</th><th scope="col">Meetings held</th><th scope="col">Customers</th><th scope="col" id="roi-revhead">New yearly revenue</th><th scope="col">Cost of a meeting</th><th scope="col">Back for each $1</th></tr></thead><tbody></tbody></table></div>
+<div class="after"><div><h3>What would change the answer</h3><ul id="roi-levers"></ul></div><div><h3>How to read it</h3><ul><li>It's a planning tool. A thin number means changing the plan and not giving up on it.</li><li>A fraction of a customer is the odds: 0.2 is a one in five chance.</li><li>"Back" counts the profit over the whole time a customer stays, and none of it arrives in the first month.</li><li>Put in your own booking and closing rates as soon as you have them. The three here are careful starting points.</li></ul></div></div>
+<p><button type="button" id="roi-copy" class="btn">Copy this estimate</button></p>
+<p class="soft">The starting numbers are an example and belong to nobody. The average comes from <a href="https://buzzlead.io/cold-email-benchmarks">BuzzLead</a>, <a href="https://www.growthtoday.co/research/cold-email-benchmarks">Growth Today</a>, <a href="https://sales.co/research/cold-email-reply-rates-by-industry">Sales.co</a> and <a href="https://socialbloom.io/research/cold-email-benchmarks-2026">Social Bloom</a>, who all sell outbound. The rates by type of buyer are from Sales.co.</p>
+</div>
+</main>
+<script>
+{
+const g=i=>document.getElementById('roi-'+i),num=i=>Math.max(0,parseFloat(g(i).value)||0),pct=i=>Math.min(100,num(i))/100;
+const money=n=>!isFinite(n)?'n/a':(n>=1e6?'$'+(n/1e6).toFixed(n>=1e7?0:1)+' million':'$'+Math.round(n>=1e4?Math.round(n/100)*100:n>=1e3?Math.round(n/10)*10:n).toLocaleString('en-US'));
+const small=n=>!isFinite(n)?'n/a':n>=10?Math.round(n).toLocaleString('en-US'):n===0?'0':n<.05?'under 0.1':String(Math.round(n*10)/10);
+let text='';
+function run(){
+  const per=+g('per').value,once=per===0,price=num('price'),yearly=price*(once?1:per),years=once?1:num('years');
+  g('years').disabled=once;
+  const worth=yearly*years*pct('margin'),people=num('people')*Math.max(1,num('months')),cost=num('cost')*Math.max(1,num('months'))+num('setup');
+  const win=pct('book')*pct('held')*pct('close'),k=people/1000,even=Math.round(cost/(k*win*worth)*1e6)/1e6;
+  const ok=isFinite(even)&&even>0;
+  g('even').textContent=ok?small(even):'n/a';
+  g('mark').style.left=Math.min(ok?even:0,6)/6*100+'%';
+  let say=!ok?'Fill in a price, a cost, some people and the three rates.':even<=1?"That's at or under the bar every message has to clear, so a modest campaign covers its cost.":even<=2.5?"That's at or under average, so an average campaign covers its cost.":even<=5?"That's between average and good, so it takes a better campaign than most to come out ahead.":even<=8?"That's above what we call good, so change one of the things below before you start.":"Email alone is unlikely to cover its cost on these numbers. Change one of the things below first.";
+  const [rate,who,n]=g('buyer').value.split('|');
+  if(ok&&who)say+=` ${who} answered at about ${rate} in 1,000 in one agency's study (${n} people)`+(+rate>=even?", which is above your break-even.":", which is below it. Read the row closest to that rate, or start with someone else at the same company.");
+  g('say').textContent=say;
+  g('revhead').textContent=once?'New revenue':'New yearly revenue';
+  const body=g('table').tBodies[0];body.textContent='';
+  text=`Break-even: ${ok?small(even):'n/a'} interested for every 1,000 people\n${people.toLocaleString('en-US')} people over ${Math.max(1,num('months'))} months for ${money(cost)}. A customer is worth ${money(worth)} in profit.\n`;
+  for(const [r,label] of [[.5,'0.5, half the bar'],[1,'1, the bar'],[2.5,'2.5, average'],[5,'5, good']]){
+    const i=k*r,h=i*pct('book')*pct('held'),c=h*pct('close'),row=[label,small(i),small(h),small(c),money(c*yearly),h?money(cost/h):'n/a',cost?'$'+(c*worth/cost).toFixed(2):'n/a'];
+    const tr=body.insertRow();if(ok&&r>=even)tr.className='pays';
+    row.forEach((v,j)=>{const td=tr.insertCell();td.textContent=v;if(j)td.dataset.l=g('table').tHead.rows[0].cells[j].textContent});
+    text+=`\nAt ${label}: ${row[1]} interested, ${row[2]} meetings held, ${row[3]} customers, ${row[4]} ${once?'new revenue':'new yearly revenue'}, ${row[5]} a meeting, ${row[6]} back for each $1`;
+  }
+  const L=g('levers');L.textContent='';const add=s=>{const li=document.createElement('li');li.textContent=s;L.append(li)};
+  if(ok){
+    const at=2.5*k;
+    if(even>2.5){
+      add(`To break even at 2.5 in 1,000, any one of these does it on its own.`);
+      add(`A customer worth ${money(cost/(at*win))} in profit. Yours is worth ${money(worth)}.`);
+      const close=cost/(at*pct('book')*pct('held')*worth);
+      add(close<=1?`${Math.ceil(close*100)}% of meetings becoming customers. You're at ${Math.round(pct('close')*100)}%.`:`Closing more can't do it alone, even at every meeting won.`);
+      const spend=(at*win*worth-num('setup'))/Math.max(1,num('months'));
+      add(spend>0?`A monthly cost of ${money(spend)}. You're at ${money(num('cost'))}.`:`Spending less each month can't do it alone, because the setup costs more than it would bring.`);
+    }else{
+      add(`There's room: at 2.5 in 1,000 you could spend up to ${money((at*win*worth-num('setup'))/Math.max(1,num('months')))} a month and still break even.`);
+      add(`A customer only has to be worth ${money(cost/(at*win))} in profit at that rate. Yours is worth ${money(worth)}.`);
+      add(`At the bar, 1 in 1,000, a customer has to be worth ${money(cost/(k*win))}.`);
+    }
+    add(`More people each month spreads the fixed costs, as long as someone can answer the replies.`);
+  }
+}
+document.getElementById('roi').addEventListener('input',run);document.getElementById('roi').addEventListener('submit',e=>e.preventDefault());
+g('copy').onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText(text);b.textContent='Copied'}catch{b.textContent='Copying is blocked here'}setTimeout(()=>b.textContent='Copy this estimate',1800)};
+run();
+}
+</script>
+
+</body></html>
