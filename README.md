@@ -111,7 +111,7 @@ Everything is inside [`skills/complete-outbound-engine`](skills/complete-outboun
 
 ## What this doesn't do
 
-This isn't for newsletters or email to people who signed up, and it isn't legal advice. There's no list of people or sending tool bundled inside, and the folder never recommends a brand of tool. The five automation guides aren't ready-made files to import either, because each one has to fit the tools you already use.
+This isn't for newsletters or email to people who signed up, and it isn't legal advice. There's no list of people or sending tool bundled inside. The tools it names are examples, and there are plenty of others for every job. The five automation guides aren't ready-made files to import either, because each one has to fit the tools you already use.
 
 ## Who made it
 

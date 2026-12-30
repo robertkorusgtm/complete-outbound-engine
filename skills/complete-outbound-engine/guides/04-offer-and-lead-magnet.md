@@ -42,7 +42,12 @@ Most companies push the first one and forget the rest. In a cold email the last 
 
 ## How to find it
 
-Ask the people who sell it what single thing convinces a buyer, then make that the first step. If buyers are sold when they see their own number, the offer is to work out that number for them.
+Four routes, in the order to try them:
+
+1. **The moment the buyer gets it.** Ask what single thing convinces people, then make that the first step. If buyers are sold when they see their own number, the offer is to work out that number for them.
+2. **What you already do on the first call.** When every sales call opens with an assessment, offer the assessment.
+3. **What someone will know afterward.** "You'll know your risk by Friday" beats "let's set up a call".
+4. **What you already have,** reworked into one page somebody can use in 30 minutes.
 
 ## Make the first yes easy
 

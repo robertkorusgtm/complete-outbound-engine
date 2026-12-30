@@ -51,13 +51,29 @@ This is a description and not a finished workflow, because the right one depends
 3. **Check the draft with plain rules, not another model.** Every number, price, date and link in it has to be in the sheet, the thread or the calendar. Anything that isn't becomes "needs a fact".
 4. Put it on the card with those gaps in bold.
 
-## The buttons
+## What each button does
 
-Start with five: claim it, edit and send, open the thread, not a yes, and hand it over. Sit down with the person who answers replies and write one line for each: what changes on the card, which reminders stop, and what gets saved. Two cases need an answer before you build. One is two people pressing Claim at once, and the other is somebody answering from the inbox who never touches the card.
+| Button | Straight away | Then |
+|---|---|---|
+| **Claim** | The card says who has it and since when | The 5 and 15 minute nudges are canceled. The 60 minute one stays |
+| **Edit and send** | A form opens with the draft, the sender and the recipient | It won't send while a "needs a fact" is left. It sends from the same address in the same thread, reads the thread back, and only then says "Answered" |
+| **Open thread** | The thread opens in the inbox | Nothing changes |
+| **Not a yes** | Five choices | The label changes in the inbox, which runs that label's own steps. The nudges stop and the correction is kept. A handoff to a colleague is one of the choices, and it still counts as interested, so the nudges carry on |
+| **Snooze** | One hour, this afternoon or tomorrow at 8 AM | The owner's nudges move. The manager's still counts from the first reply |
+| **Hand it over** | Pick a colleague | The new owner is tagged and gets their own 5 and 15 minutes |
+| **Meeting booked, Went quiet** | A booking asks for the day of the meeting and saves today's date beside it | Both go to the CRM |
+| **Write to the person they named,** on a handoff | The draft to them opens, once the job check and the email check have passed | The rep sends it the same day, and it says who sent you. If a check fails, the card says which one and the rep asks for an introduction instead |
+| **I've handled it,** on the private message | It closes, with who and when | That person stays blocked |
 
-**Read the thread once more right before anything is sent.** The person may have said no while the draft was open, and then nothing goes out.
+- **When two people press Claim,** the first one wins and the second is told who has it.
+- **When someone answers from the inbox and never touches the card,** the inbox reports your own outgoing message, and that marks the card answered. Without this the nudges chase people who have already done the job.
+- **Read the thread once more right before anything is sent.** The person may have said no while the draft was open, and then nothing goes out.
 
-**Keep the machine's draft beside the answer that was really sent.** After 100 of them you can see which kinds of reply need no correction, and which ones still need a person to think.
+## What each row keeps
+
+The thread, the person and the company. The campaign, the version and which email they answered. The label, how sure the model was, and whether the sensitive flag was on. The owner and the backup. When it arrived, was posted, claimed and answered, and by whom. The machine's draft beside what the person really sent. The outcome. The ID of every message that comes in, because that's how you tell a repeat from a second reply. The IDs of the chat message and its three nudges, so they can be changed or canceled.
+
+**The draft beside the sent answer is the most useful thing here.** After 100 of them you can see which kinds of reply need no correction, and which ones still need a person to think.
 
 ## Two quiet jobs that run beside it
 
@@ -75,7 +91,14 @@ Start with five: claim it, edit and send, open the thread, not a yes, and hand i
 
 ## When something fails
 
-Decide what happens when the sorting model gives no answer, the draft fails, the chat tool refuses the message, the answer doesn't send, or the same reply is reported twice. Save the ID of every message that comes in, because that's how you tell a repeat from a second reply. One rule settles most of them: a possible yes always reaches a person, even when everything else has broken.
+| What fails | What it does |
+|---|---|
+| The sorting model gives no answer | The card still posts as "Unsorted, please read". Missing a yes costs more than a false alarm |
+| The draft fails or takes over two minutes | The card stays, with "No draft. Write your own" |
+| The chat tool refuses the card | Two more tries, then an email to the owner and an alert to the builder |
+| The answer doesn't send | The card stays open and says so. The words are saved as a draft in the inbox |
+| The same reply is reported twice | The message ID is already in the table, so the second one is ignored |
+| Everything was down for an hour | An hourly check compares interested threads in the inbox with rows in the table, and posts a card for any that have none |
 
 ## Prove it works
 

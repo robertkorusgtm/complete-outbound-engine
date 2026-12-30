@@ -18,7 +18,7 @@ Then go through the eight jobs in `guides/fit-it-to-your-tools.md` and fill in `
 
 1. **Start with what they own.** Look up in that tool's current help pages whether it can do what the job needs.
 2. **Say one of three things:** it does the job, it does part of it, or they need something else.
-3. **When something is missing,** show two or three choices with what each costs today, from the sellers' own pages. Say which one you'd pick for them and why. They choose.
+3. **When something is missing,** show two or three choices with what each costs today, from the sellers' own pages. Start from the examples in `guides/fit-it-to-your-tools.md`, and look beyond them, because there are plenty more. Say which one you'd pick for them and why. They choose.
 4. **Say what it can't do.** A gap found today is cheap. The same gap found on launch day isn't.
 
 **Prove each connection.** Every job in that guide ends with a check. Run it, or have them run it and tell you what they saw. Write the result and the date in `my-tools.md`. Some proofs have to wait. The filters for job 3 come out of stage 3, the alert and the CRM are proved in stage 7, and the placement test runs in launch week. Write "waits for stage 3" where the date would go. A tool that says "connected" hasn't been proved yet.

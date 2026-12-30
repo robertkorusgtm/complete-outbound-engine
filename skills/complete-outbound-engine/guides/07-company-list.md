@@ -66,11 +66,12 @@ With two people at most from each company, plan on a little over one who ends up
 |---|---|---|
 | **Big company databases** | Volume, and filters on industry and size | Old headcounts, and categories that mean something else |
 | **Enrichment tables,** which pull from several databases at once | Merging and checking in one place | Credits spent on rows you'd have dropped |
+| **Many sources on one account,** used by your AI assistant | Filling gaps, and trying a source before you pay for a plan | Spending faster than you can check. Set a limit first |
 | **Lookalike searches** | Finding companies you couldn't describe with filters | They find similar websites and not similar needs |
 | **Lists for one market,** such as online shops or local businesses | Markets the big databases miss | Terms that limit how you may use them |
 | **Public records and directories** | Regulated and licensed businesses | Names that don't match the website |
 
-**Test before you trust.** Pull 50 companies from each source you already pay for, with the same filters. Check 25 from each against the live company page, and write down how many really fit. Use the best one or two, and pay for another only when the list is still short.
+**Test before you trust.** Pull 50 companies from each source you already pay for, with the same filters. Check 25 from each against the live company page, and write down how many really fit. Use the best one or two, and pay for another only when the list is still short. There are examples of each kind in [the tools guide](fit-it-to-your-tools.md).
 
 ## 7. Merge into one row for each company
 

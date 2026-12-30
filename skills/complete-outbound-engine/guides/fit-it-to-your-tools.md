@@ -1,6 +1,6 @@
 # Fit it to your tools
 
-**Nothing in this folder needs a particular tool.** It needs eight jobs done. This page says what each job takes, how to find out whether a tool you already pay for can do it, and how to prove that it really does.
+**Nothing in this folder needs a particular tool.** It needs eight jobs done. This page says how those jobs fit together, which tools can do each one, how to find out whether a tool you already pay for is enough, and how to prove that it really works.
 
 ## How to fit any step to a tool
 
@@ -15,6 +15,62 @@
 6. **Read it back.** Open the record in the tool and look. A message that says it worked isn't proof.
 
 **Before you connect anything,** find out what the connection can see and change. Give it the least it needs. Keys go into the tool's own settings or a password manager, and never into a chat, a document or this folder.
+
+## How the tools fit together
+
+The eight jobs sit in four layers, and each layer hands its work to the next one:
+
+1. **Data** finds the companies, the people and their email addresses. That's jobs 3 and 4. The same tools can often find the signal from stage 3, which is your reason to write now.
+2. **Sending** gets the email out and checks where it lands. That's jobs 1, 2 and 8.
+3. **Replies** put every answer in front of a person. That's jobs 5 and 6.
+4. **The record** ties replies, meetings and deals back to the campaign. That's job 7, your CRM.
+
+One tool can cover several jobs. You can also change one later without rebuilding the rest, because the next layer only needs the checked list or the reply, and not the tool it came from.
+
+**There are plenty of good tools for every job.** The names below are examples to show you what kind of thing does it. They aren't a ranking or a shopping list, and this market changes every few months. When a tool you already pay for passes the proof for its job, keep it.
+
+| Job | Examples |
+|---|---|
+| 1. Domains and mailboxes | Zapmail or Inboxkit for Google Workspace mailboxes that are ready for sending. Or a registrar such as Porkbun, with Google Workspace you set up yourself |
+| 2. Sending and warmup | Email Bison, Smartlead, Instantly, HotHawk |
+| 3. Companies and people | One database: Apollo, Ocean.io, AI Ark, Prospeo, LinkedIn Sales Navigator. Many at once: Clay, Treg, Deepline |
+| 4. Finding and checking emails | To find: Findymail, Icypeas, LeadMagic, Prospeo. To try several in turn: Clay, Deepline, FullEnrich, BetterContact. To check: ZeroBounce, MillionVerifier, BounceBan |
+| 5. The reply inbox | The one in your sending tool, HotHawk, or a shared team inbox such as Missive or Front |
+| 6. Alerts and automation | n8n, Make or Zapier, with the alert going to Slack or Teams |
+| 7. The CRM | HubSpot, Salesforce, Pipedrive, Attio |
+| 8. Placement tests | EmailGuard, GlockApps, MailReach, or the test inside a sending tool such as Instantly |
+
+We checked these on their makers' own sites in December 2026. Korus GTM has partner deals with a few of them, and no link in this folder pays us.
+
+## One database, or many at once
+
+No single database has every company or every person, so a second source usually helps more here than anywhere else. There are three ways to buy data:
+
+| Kind | Examples | Fits when | Watch for |
+|---|---|---|---|
+| **One database** | Apollo, Ocean.io, AI Ark, Prospeo | You want to search, see a count and export the same afternoon | You only find what that one has |
+| **A table that pulls from many** | Clay | You want to see the list as it's built, with a column for each check | Credits spent on rows you'd have dropped |
+| **Many sources on one account, used by your AI assistant** | Treg, Deepline | Your assistant does the searching and the checking | An assistant spends quickly, so agree on a limit and start with 10 rows |
+
+Most data tools can connect to an assistant now. **The third kind was made for one,** so look at it when an assistant is walking you through this folder.
+
+- **[Treg](https://treg.to)** gives an assistant one key to data tools from more than 150 providers, and you pay for each call instead of a subscription. It suits one-off lookups, trying a source before you commit to it, and filling the gaps your main database leaves.
+- **[Deepline](https://deepline.com)** connects an assistant to a long list of data providers too. It also keeps the results in a database, repeats a set of steps you've saved, and watches for changes such as a new job or a funding round. It suits a list you rebuild every month.
+
+**If you're starting from nothing,** one database is enough for the first 100 people. When it runs short, add one tool that reaches many sources. Pull 50 companies from each with the same filters, score them the way [guide 7](07-company-list.md) says, and pay only for the ones that score well.
+
+## Three setups, side by side
+
+These show how the pieces go together at the sizes in stage 1. Swap any name for another that passes the same proof.
+
+| Layer | By hand, about 8 mailboxes | Starter or Standard, 30 to 60 mailboxes | Wide, about 120 mailboxes |
+|---|---|---|---|
+| **Data** | Apollo, then ZeroBounce to check the emails | Ocean.io or Apollo for companies and people, Clay to try several email finders in turn, then MillionVerifier | Two or three databases, then Treg or Deepline for the gaps. A second checker looks at the addresses the first one isn't sure of |
+| **Sending** | Google Workspace mailboxes from one seller, sent through Instantly, with GlockApps for the placement test | Mailboxes from Zapmail or Inboxkit, sent through Smartlead, with EmailGuard for the placement test | Mailboxes from more than one seller, sent through Email Bison or Smartlead, with EmailGuard for the placement test |
+| **Replies** | The inbox in the sending tool, looked at three times a day | The same inbox, with Zapier or Make sending an alert to Slack | One inbox for every mailbox, such as HotHawk, with n8n sending the alerts and reminders |
+| **The record** | Your CRM or a table, filled in by hand | HubSpot or Salesforce, with the fields filled in by automation | The same, with the number of people emailed added to the campaign once a day |
+
+Every size runs a placement test before launch and once a month after that.
 
 ## The eight jobs
 
